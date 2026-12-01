@@ -1,0 +1,33 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { JSDOM } = require('jsdom');
+
+(async function () {
+  const dom = new JSDOM('<form class="cart"><div class="rmwc-rental-box"><div id="rmwc-calendar"></div><input id="rmwc_start_date"><input id="rmwc_end_date"><input class="qty" value="1"></div></form>', { runScripts: 'outside-only', url: 'https://shop.example/' });
+  const { window } = dom;
+  const $ = require('jquery')(window);
+  window.jQuery = $;
+  window.RMWCData = { ajaxUrl: '/test', productId: 1, locale: 'en-US', currency: 'EUR', strings: {} };
+  $.get = () => $.Deferred().resolve({ success: true, data: { bookings: [], capacity: 2 } }).promise();
+  window.eval(fs.readFileSync(path.join(__dirname, '../assets/rental.js'), 'utf8'));
+  await new Promise((resolve) => $(resolve));
+  const calendar = window.document.getElementById('rmwc-calendar');
+  const first = calendar.querySelector('[data-date]:not(:disabled)');
+  assert.ok(first, 'Available day exists');
+  assert.match(first.getAttribute('aria-label'), /\d{4}/, 'Day has a full accessible date');
+  assert.equal(first.getAttribute('aria-pressed'), 'false');
+  const date = first.dataset.date;
+  first.focus();
+  $(first).trigger('click');
+  const selected = calendar.querySelector('[data-date="' + date + '"]');
+  assert.equal(selected.getAttribute('aria-pressed'), 'true', 'Selection is exposed to assistive technology');
+  assert.equal(window.document.activeElement, selected, 'Focus survives calendar replacement after selection');
+  assert.match(window.document.querySelector('.rmwc-calendar-status[aria-live="polite"]').textContent, /\d{4}/, 'Selection is announced');
+  const next = calendar.querySelector('.rmwc-next');
+  next.focus();
+  $(next).trigger('click');
+  assert.equal(window.document.activeElement, calendar.querySelector('.rmwc-next'), 'Navigation retains keyboard focus after availability refresh');
+  dom.window.close();
+  console.log('PASS: Calendar date labels, selection state, live announcement and focus retention.');
+})().catch((error) => { console.error(error); process.exitCode = 1; });

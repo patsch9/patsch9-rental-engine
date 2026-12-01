@@ -1,22 +1,21 @@
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: Patsch9 Rental Engine for WooCommerce 2026.10.3\n"
+"Project-Id-Version: Patsch9 Rental Engine for WooCommerce 2026.12.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/patsch9-rental-engine\n"
+"POT-Creation-Date: 2026-10-12 13:00+0000\n"
+"PO-Revision-Date: 2026-10-12 13:00+0000\n"
 "Last-Translator: Patrick Schmidt\n"
 "Language-Team: German\n"
+"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-12 13:00+0000\n"
-"PO-Revision-Date: 2026-10-12 13:00+0000\n"
-"Language: de_DE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: patsch9-rental-engine\n"
 
 #. Plugin Name of the plugin
-#: patsch9-rental-engine.php
-#: patsch9-rental-engine.php:221
-#: patsch9-rental-engine.php:230
+#: patsch9-rental-engine.php patsch9-rental-engine.php:221 patsch9-rental-engine.php:230
 msgid "Patsch9 Rental Engine for WooCommerce"
 msgstr "Patsch9 Rental Engine for WooCommerce"
 
@@ -40,9 +39,7 @@ msgstr "Patrick Schmidt"
 msgid "https://github.com/patsch9"
 msgstr "https://github.com/patsch9"
 
-#: includes/class-rmwc-legacy-migration.php:251
-#: includes/class-rmwc-plugin.php:1983
-#: includes/class-rmwc-plugin.php:2103
+#: includes/class-rmwc-legacy-migration.php:251 includes/class-rmwc-plugin.php:1983 includes/class-rmwc-plugin.php:2103
 msgid "The rental configuration for this cart item is no longer available. Please remove the item and add it again."
 msgstr "Die Mietkonfiguration dieses Warenkorbartikels ist nicht mehr verfügbar. Bitte entfernen Sie den Artikel und fügen Sie ihn erneut hinzu."
 
@@ -58,10 +55,7 @@ msgstr "Migration der Patsch9 Rental Engine wurde gestoppt."
 msgid "Rental data could not be upgraded safely. Existing data has been preserved and rental checkout is blocked. Please back up the database, check the database error log and resolve any conflicting legacy and current data before retrying."
 msgstr "Die Mietdaten konnten nicht sicher aktualisiert werden. Vorhandene Daten bleiben erhalten; der Miet-Checkout ist gesperrt. Bitte ein Datenbank-Backup erstellen, das Datenbank-Fehlerprotokoll prüfen und Konflikte zwischen alten und neuen Daten vor einem erneuten Versuch beheben."
 
-#: includes/class-rmwc-plugin.php:293
-#: includes/class-rmwc-plugin.php:300
-#: includes/class-rmwc-plugin.php:1121
-#: includes/class-rmwc-plugin.php:1129
+#: includes/class-rmwc-plugin.php:293 includes/class-rmwc-plugin.php:300 includes/class-rmwc-plugin.php:1121 includes/class-rmwc-plugin.php:1129
 msgid "Please select a valid rental period."
 msgstr "Bitte einen gültigen Mietzeitraum wählen."
 
@@ -72,8 +66,7 @@ msgid "Pickup or rental start is not available on %s. Please choose a different 
 msgstr "Am %s ist keine Abholung bzw. kein Mietbeginn möglich. Bitte einen anderen Starttag wählen."
 
 #. translators: %s: Localized weekday name.
-#: includes/class-rmwc-plugin.php:311
-#: includes/class-rmwc-plugin.php:318
+#: includes/class-rmwc-plugin.php:311 includes/class-rmwc-plugin.php:318
 msgid "selected weekday"
 msgstr "gewählten Wochentag"
 
@@ -83,10 +76,7 @@ msgstr "gewählten Wochentag"
 msgid "Return is not available on %s. Please choose a different return date."
 msgstr "Am %s ist keine Rückgabe möglich. Bitte einen anderen Rückgabetag wählen."
 
-#: includes/class-rmwc-plugin.php:337
-#: includes/class-rmwc-plugin.php:347
-#: includes/v2/modules/class-rmwc-v2-documents.php:643
-#: includes/v2/modules/class-rmwc-v2-integrations.php:58
+#: includes/class-rmwc-plugin.php:337 includes/class-rmwc-plugin.php:347 includes/v2/modules/class-rmwc-v2-documents.php:643 includes/v2/modules/class-rmwc-v2-integrations.php:58
 msgid "Rental"
 msgstr "Vermietung"
 
@@ -130,9 +120,7 @@ msgstr "Verfügbare Anzahl"
 msgid "How many identical rental units of this product can be rented at the same time."
 msgstr "Wie viele identische Geräte dieses Produkts gleichzeitig vermietet werden können."
 
-#: includes/class-rmwc-plugin.php:402
-#: includes/class-rmwc-plugin.php:2874
-#: includes/class-rmwc-plugin.php:2894
+#: includes/class-rmwc-plugin.php:402 includes/class-rmwc-plugin.php:2874 includes/class-rmwc-plugin.php:2894
 msgid "Pickup / rental start"
 msgstr "Abholung / Mietbeginn"
 
@@ -156,8 +144,7 @@ msgstr "Miettage werden anhand des Abhol- und Rückgabedatums berechnet. Eine R�
 msgid "Maximum rental period"
 msgstr "Maximale Mietdauer"
 
-#: includes/class-rmwc-plugin.php:433
-#: includes/class-rmwc-plugin.php:451
+#: includes/class-rmwc-plugin.php:433 includes/class-rmwc-plugin.php:451
 msgid "0 or empty = unlimited."
 msgstr "0 oder leer = unbegrenzt."
 
@@ -213,14 +200,7 @@ msgstr "Leer = Standard-Mietpreis"
 msgid "Security deposit & handover"
 msgstr "Kaution & Übergabe"
 
-#: includes/class-rmwc-plugin.php:504
-#: includes/class-rmwc-plugin.php:1050
-#: includes/class-rmwc-plugin.php:1880
-#: includes/class-rmwc-plugin.php:3287
-#: includes/v2/modules/class-rmwc-v2-documents.php:467
-#: includes/v2/modules/class-rmwc-v2-documents.php:468
-#: includes/v2/modules/class-rmwc-v2-documents.php:664
-#: includes/v2/modules/class-rmwc-v2-workflow.php:639
+#: includes/class-rmwc-plugin.php:504 includes/class-rmwc-plugin.php:1050 includes/class-rmwc-plugin.php:1880 includes/class-rmwc-plugin.php:3287 includes/v2/modules/class-rmwc-v2-documents.php:467 includes/v2/modules/class-rmwc-v2-documents.php:468 includes/v2/modules/class-rmwc-v2-documents.php:664 includes/v2/modules/class-rmwc-v2-workflow.php:639
 msgid "Security deposit"
 msgstr "Kaution"
 
@@ -404,9 +384,7 @@ msgstr "Samstag"
 msgid "Sunday"
 msgstr "Sonntag"
 
-#: includes/class-rmwc-plugin.php:643
-#: includes/class-rmwc-plugin.php:812
-#: includes/v2/modules/class-rmwc-v2-materials.php:163
+#: includes/class-rmwc-plugin.php:643 includes/class-rmwc-plugin.php:812 includes/v2/modules/class-rmwc-v2-materials.php:163
 msgid "Material"
 msgstr "Material"
 
@@ -414,24 +392,19 @@ msgstr "Material"
 msgid "for 20 persons"
 msgstr "für 20 Personen"
 
-#: includes/class-rmwc-plugin.php:646
-#: includes/class-rmwc-plugin.php:814
+#: includes/class-rmwc-plugin.php:646 includes/class-rmwc-plugin.php:814
 msgid "once"
 msgstr "einmal"
 
-#: includes/class-rmwc-plugin.php:646
-#: includes/class-rmwc-plugin.php:815
-#: includes/class-rmwc-plugin.php:1051
+#: includes/class-rmwc-plugin.php:646 includes/class-rmwc-plugin.php:815 includes/class-rmwc-plugin.php:1051
 msgid "per rental unit"
 msgstr "je Gerät"
 
-#: includes/class-rmwc-plugin.php:646
-#: includes/class-rmwc-plugin.php:816
+#: includes/class-rmwc-plugin.php:646 includes/class-rmwc-plugin.php:816
 msgid "per rental day"
 msgstr "pro Miettag"
 
-#: includes/class-rmwc-plugin.php:655
-#: includes/class-rmwc-plugin.php:817
+#: includes/class-rmwc-plugin.php:655 includes/class-rmwc-plugin.php:817
 msgid "up to 10 km"
 msgstr "bis zu 10 km"
 
@@ -439,8 +412,7 @@ msgstr "bis zu 10 km"
 msgid "for 20 people"
 msgstr "für 20 Personen"
 
-#: includes/class-rmwc-plugin.php:818
-#: includes/v2/modules/class-rmwc-v2-materials.php:200
+#: includes/class-rmwc-plugin.php:818 includes/v2/modules/class-rmwc-v2-materials.php:200
 msgid "Rental accessory product"
 msgstr "Miet-Zubehörprodukt"
 
@@ -448,8 +420,7 @@ msgstr "Miet-Zubehörprodukt"
 msgid "Search rental accessories…"
 msgstr "Miet-Zubehör suchen…"
 
-#: includes/class-rmwc-plugin.php:820
-#: includes/v2/modules/class-rmwc-v2-materials.php:204
+#: includes/class-rmwc-plugin.php:820 includes/v2/modules/class-rmwc-v2-materials.php:204
 msgid "Price, tax, stock, and the \"Sold individually\" setting are taken directly from this WooCommerce product."
 msgstr "Preis, Steuer, Lagerbestand und die Einstellung „Einzeln verkauft“ werden direkt aus diesem WooCommerce-Produkt übernommen."
 
@@ -461,18 +432,15 @@ msgstr "Kundenanzeige"
 msgid "e.g. for approx. 1 kg sweet popcorn"
 msgstr "z.B. für ca. 1 kg süßes Popcorn"
 
-#: includes/class-rmwc-plugin.php:823
-#: includes/v2/modules/class-rmwc-v2-materials.php:209
+#: includes/class-rmwc-plugin.php:823 includes/v2/modules/class-rmwc-v2-materials.php:209
 msgid "Optional. Empty = use product name."
 msgstr "Optional. Leer = Produktname verwenden."
 
-#: includes/class-rmwc-plugin.php:824
-#: includes/v2/modules/class-rmwc-v2-materials.php:212
+#: includes/class-rmwc-plugin.php:824 includes/v2/modules/class-rmwc-v2-materials.php:212
 msgid "Calculation"
 msgstr "Berechnung"
 
-#: includes/class-rmwc-plugin.php:825
-#: includes/v2/modules/class-rmwc-v2-materials.php:214
+#: includes/class-rmwc-plugin.php:825 includes/v2/modules/class-rmwc-v2-materials.php:214
 msgid "1× per booking"
 msgstr "1× je Buchung"
 
@@ -480,18 +448,15 @@ msgstr "1× je Buchung"
 msgid "Remove rental accessory from group"
 msgstr "Miet-Zubehör aus der Gruppe entfernen"
 
-#: includes/class-rmwc-plugin.php:827
-#: includes/v2/modules/class-rmwc-v2-materials.php:162
+#: includes/class-rmwc-plugin.php:827 includes/v2/modules/class-rmwc-v2-materials.php:162
 msgid "Group name"
 msgstr "Bezeichnung der Gruppe"
 
-#: includes/class-rmwc-plugin.php:828
-#: includes/v2/modules/class-rmwc-v2-materials.php:166
+#: includes/class-rmwc-plugin.php:828 includes/v2/modules/class-rmwc-v2-materials.php:166
 msgid "Selection type"
 msgstr "Art der Auswahl"
 
-#: includes/class-rmwc-plugin.php:829
-#: includes/v2/modules/class-rmwc-v2-materials.php:168
+#: includes/class-rmwc-plugin.php:829 includes/v2/modules/class-rmwc-v2-materials.php:168
 msgid "Single selection – at most one option"
 msgstr "Einzelauswahl – maximal eine Option"
 
@@ -499,13 +464,11 @@ msgstr "Einzelauswahl – maximal eine Option"
 msgid "Multiple selection – multiple options allowed"
 msgstr "Mehrfachauswahl – mehrere Optionen erlaubt"
 
-#: includes/class-rmwc-plugin.php:831
-#: includes/v2/modules/class-rmwc-v2-materials.php:173
+#: includes/class-rmwc-plugin.php:831 includes/v2/modules/class-rmwc-v2-materials.php:173
 msgid "Required selection"
 msgstr "Erforderliche Auswahl"
 
-#: includes/class-rmwc-plugin.php:832
-#: includes/v2/modules/class-rmwc-v2-materials.php:176
+#: includes/class-rmwc-plugin.php:832 includes/v2/modules/class-rmwc-v2-materials.php:176
 msgid "At least one option must be selected"
 msgstr "Mindestens eine Option muss gewählt werden"
 
@@ -513,8 +476,7 @@ msgstr "Mindestens eine Option muss gewählt werden"
 msgid "+ Add accessory"
 msgstr "+ Zubehör hinzufügen"
 
-#: includes/class-rmwc-plugin.php:834
-#: includes/v2/modules/class-rmwc-v2-materials.php:182
+#: includes/class-rmwc-plugin.php:834 includes/v2/modules/class-rmwc-v2-materials.php:182
 msgid "Remove accessory group"
 msgstr "Zubehörgruppe entfernen"
 
@@ -526,38 +488,31 @@ msgstr "Noch kein Zubehör in dieser Gruppe. Mindestens ein Produkt hinzufügen.
 msgid "Remove checklist item"
 msgstr "Checklistenpunkt entfernen"
 
-#: includes/class-rmwc-plugin.php:871
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:871 includes/class-rmwc-plugin.php:3326
 msgid "Mon"
 msgstr "Mo"
 
-#: includes/class-rmwc-plugin.php:872
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:872 includes/class-rmwc-plugin.php:3326
 msgid "Tue"
 msgstr "Di"
 
-#: includes/class-rmwc-plugin.php:873
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:873 includes/class-rmwc-plugin.php:3326
 msgid "Wed"
 msgstr "Mi"
 
-#: includes/class-rmwc-plugin.php:874
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:874 includes/class-rmwc-plugin.php:3326
 msgid "Thu"
 msgstr "Do"
 
-#: includes/class-rmwc-plugin.php:875
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:875 includes/class-rmwc-plugin.php:3326
 msgid "Fri"
 msgstr "Fr"
 
-#: includes/class-rmwc-plugin.php:876
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:876 includes/class-rmwc-plugin.php:3326
 msgid "Sat"
 msgstr "Sa"
 
-#: includes/class-rmwc-plugin.php:877
-#: includes/class-rmwc-plugin.php:3326
+#: includes/class-rmwc-plugin.php:877 includes/class-rmwc-plugin.php:3326
 msgid "Sun"
 msgstr "So"
 
@@ -589,8 +544,7 @@ msgstr "An diesem Wochentag sind keine Rückgaben möglich."
 msgid "This period cannot be booked, does not meet the permitted rental duration, or there is not enough stock available."
 msgstr "Dieser Zeitraum ist nicht buchbar, liegt außerhalb der zulässigen Mietdauer oder es ist nicht genügend Bestand verfügbar."
 
-#: includes/class-rmwc-plugin.php:885
-#: includes/class-rmwc-plugin.php:1192
+#: includes/class-rmwc-plugin.php:885 includes/class-rmwc-plugin.php:1192
 msgid "Weekend rate"
 msgstr "Wochenendtarif"
 
@@ -598,14 +552,11 @@ msgstr "Wochenendtarif"
 msgid "Tiered rate"
 msgstr "Staffeltarif"
 
-#: includes/class-rmwc-plugin.php:887
-#: includes/class-rmwc-plugin.php:1248
+#: includes/class-rmwc-plugin.php:887 includes/class-rmwc-plugin.php:1248
 msgid "Weekday rate"
 msgstr "Wochentagstarif"
 
-#: includes/class-rmwc-plugin.php:888
-#: includes/class-rmwc-plugin.php:1248
-#: includes/class-rmwc-plugin.php:1256
+#: includes/class-rmwc-plugin.php:888 includes/class-rmwc-plugin.php:1248 includes/class-rmwc-plugin.php:1256
 msgid "Standard rate"
 msgstr "Standardtarif"
 
@@ -617,13 +568,11 @@ msgstr "Bitte geben Sie zuerst die Lieferadresse ein."
 msgid "Delivery costs could not be calculated."
 msgstr "Die Lieferkosten konnten nicht berechnet werden."
 
-#: includes/class-rmwc-plugin.php:891
-#: includes/class-rmwc-plugin.php:1018
+#: includes/class-rmwc-plugin.php:891 includes/class-rmwc-plugin.php:1018
 msgid "Calculate transport costs"
 msgstr "Transportkosten berechnen"
 
-#: includes/class-rmwc-plugin.php:893
-#: includes/v2/modules/class-rmwc-v2-materials.php:404
+#: includes/class-rmwc-plugin.php:893 includes/v2/modules/class-rmwc-v2-materials.php:404
 msgid "Select"
 msgstr "Auswählen"
 
@@ -643,8 +592,7 @@ msgstr "Miettag"
 msgid "rental days"
 msgstr "Miettage"
 
-#: includes/class-rmwc-plugin.php:898
-#: includes/v2/modules/class-rmwc-v2-materials.php:375
+#: includes/class-rmwc-plugin.php:898 includes/v2/modules/class-rmwc-v2-materials.php:375
 msgid "No add-on selected"
 msgstr "Kein Zusatz gewählt"
 
@@ -688,17 +636,11 @@ msgstr "Keine Rückgabe:"
 msgid "Booking calendar"
 msgstr "Buchungskalender"
 
-#: includes/class-rmwc-plugin.php:976
-#: includes/class-rmwc-plugin.php:1825
-#: includes/class-rmwc-plugin.php:3487
-#: includes/v2/modules/class-rmwc-v2-documents.php:413
-#: includes/v2/modules/class-rmwc-v2-documents.php:646
+#: includes/class-rmwc-plugin.php:976 includes/class-rmwc-plugin.php:1825 includes/class-rmwc-plugin.php:3487 includes/v2/modules/class-rmwc-v2-documents.php:413 includes/v2/modules/class-rmwc-v2-documents.php:646
 msgid "Start of rental"
 msgstr "Mietbeginn"
 
-#: includes/class-rmwc-plugin.php:977
-#: includes/class-rmwc-plugin.php:3224
-#: includes/class-rmwc-plugin.php:3254
+#: includes/class-rmwc-plugin.php:977 includes/class-rmwc-plugin.php:3224 includes/class-rmwc-plugin.php:3254
 msgid "Return date"
 msgstr "Rückgabedatum"
 
@@ -714,36 +656,19 @@ msgstr " / Mieteinheit"
 msgid " / rental day"
 msgstr " / Miettag"
 
-#: includes/class-rmwc-plugin.php:996
-#: includes/class-rmwc-plugin.php:1833
-#: includes/class-rmwc-plugin.php:2207
-#: includes/v2/modules/class-rmwc-v2-documents.php:415
-#: includes/v2/modules/class-rmwc-v2-documents.php:651
-#: includes/v2/modules/class-rmwc-v2-workflow.php:578
+#: includes/class-rmwc-plugin.php:996 includes/class-rmwc-plugin.php:1833 includes/class-rmwc-plugin.php:2207 includes/v2/modules/class-rmwc-v2-documents.php:415 includes/v2/modules/class-rmwc-v2-documents.php:651 includes/v2/modules/class-rmwc-v2-workflow.php:578
 msgid "Transport / handover"
 msgstr "Transport / Übergabe"
 
-#: includes/class-rmwc-plugin.php:998
-#: includes/class-rmwc-plugin.php:1813
-#: includes/v2/modules/class-rmwc-v2-documents.php:750
-#: includes/v2/modules/class-rmwc-v2-integrations.php:295
-#: includes/v2/modules/class-rmwc-v2-workflow.php:406
+#: includes/class-rmwc-plugin.php:998 includes/class-rmwc-plugin.php:1813 includes/v2/modules/class-rmwc-v2-documents.php:750 includes/v2/modules/class-rmwc-v2-integrations.php:295 includes/v2/modules/class-rmwc-v2-workflow.php:406
 msgid "Pickup and return by customer"
 msgstr "Abholung und Rückgabe durch den Kunden"
 
-#: includes/class-rmwc-plugin.php:1001
-#: includes/class-rmwc-plugin.php:1814
-#: includes/v2/modules/class-rmwc-v2-documents.php:751
-#: includes/v2/modules/class-rmwc-v2-integrations.php:296
-#: includes/v2/modules/class-rmwc-v2-workflow.php:407
+#: includes/class-rmwc-plugin.php:1001 includes/class-rmwc-plugin.php:1814 includes/v2/modules/class-rmwc-v2-documents.php:751 includes/v2/modules/class-rmwc-v2-integrations.php:296 includes/v2/modules/class-rmwc-v2-workflow.php:407
 msgid "Delivery by rental operator and return by customer"
 msgstr "Lieferung durch den Vermieter und Rückgabe durch den Kunden"
 
-#: includes/class-rmwc-plugin.php:1004
-#: includes/class-rmwc-plugin.php:1815
-#: includes/v2/modules/class-rmwc-v2-documents.php:752
-#: includes/v2/modules/class-rmwc-v2-integrations.php:297
-#: includes/v2/modules/class-rmwc-v2-workflow.php:408
+#: includes/class-rmwc-plugin.php:1004 includes/class-rmwc-plugin.php:1815 includes/v2/modules/class-rmwc-v2-documents.php:752 includes/v2/modules/class-rmwc-v2-integrations.php:297 includes/v2/modules/class-rmwc-v2-workflow.php:408
 msgid "Delivery and collection by rental operator"
 msgstr "Lieferung und Abholung durch den Vermieter"
 
@@ -759,9 +684,7 @@ msgstr "Straße, Hausnummer, Postleitzahl und Ort"
 msgid "Data protection notice: For the automatic calculation of the route, the entered delivery address is transferred to the Google Routes API."
 msgstr "Datenschutzhinweis: Zur automatischen Berechnung der Fahrstrecke wird die eingegebene Lieferadresse an die Google Routes API übertragen."
 
-#: includes/class-rmwc-plugin.php:1024
-#: includes/class-rmwc-plugin.php:1844
-#: includes/class-rmwc-plugin.php:2211
+#: includes/class-rmwc-plugin.php:1024 includes/class-rmwc-plugin.php:1844 includes/class-rmwc-plugin.php:2211
 msgid "Delivery zone"
 msgstr "Lieferzone"
 
@@ -849,10 +772,7 @@ msgstr "Diese Adresse liegt außerhalb des konfigurierten Liefergebiets."
 msgid "The automatic distance calculation is not activated."
 msgstr "Die automatische Entfernungsberechnung ist nicht aktiviert."
 
-#: includes/class-rmwc-plugin.php:1485
-#: includes/class-rmwc-plugin.php:1563
-#: includes/class-rmwc-plugin.php:1588
-#: includes/class-rmwc-plugin.php:1602
+#: includes/class-rmwc-plugin.php:1485 includes/class-rmwc-plugin.php:1563 includes/class-rmwc-plugin.php:1588 includes/class-rmwc-plugin.php:1602
 msgid "Please provide a complete delivery address."
 msgstr "Bitte eine vollständige Lieferadresse angeben."
 
@@ -876,8 +796,7 @@ msgstr "Die Lieferadresse konnte nicht zuverlässig berechnet werden. Bitte Adre
 msgid "The determined delivery distance is not plausible."
 msgstr "Die ermittelte Lieferentfernung ist nicht plausibel."
 
-#: includes/class-rmwc-plugin.php:1552
-#: includes/class-rmwc-plugin.php:1606
+#: includes/class-rmwc-plugin.php:1552 includes/class-rmwc-plugin.php:1606
 msgid "Too many distance queries. Please try again later."
 msgstr "Zu viele Entfernungsabfragen. Bitte später erneut versuchen."
 
@@ -897,14 +816,11 @@ msgstr "Für dieses Produkt ist keine Lieferung möglich."
 msgid "Delivery flat rate"
 msgstr "Lieferpauschale"
 
-#: includes/class-rmwc-plugin.php:1621
-#: includes/class-rmwc-plugin.php:1625
+#: includes/class-rmwc-plugin.php:1621 includes/class-rmwc-plugin.php:1625
 msgid "Please select a valid delivery zone."
 msgstr "Bitte eine gültige Lieferzone wählen."
 
-#: includes/class-rmwc-plugin.php:1650
-#: includes/v2/modules/class-rmwc-v2-materials.php:431
-#: includes/v2/modules/class-rmwc-v2-terms.php:398
+#: includes/class-rmwc-plugin.php:1650 includes/v2/modules/class-rmwc-v2-materials.php:431 includes/v2/modules/class-rmwc-v2-terms.php:398
 msgid "The rental data could not be verified. Please reload page."
 msgstr "Die Mietdaten konnten nicht verifiziert werden. Bitte Seite neu laden."
 
@@ -924,33 +840,23 @@ msgstr "Lieferung durch den Vermieter ist für dieses Produkt nicht verfügbar."
 msgid "Delivery and collection by the rental operator is not available for this product."
 msgstr "Lieferung und Abholung durch den Vermieter ist für dieses Produkt nicht verfügbar."
 
-#: includes/class-rmwc-plugin.php:1826
-#: includes/class-rmwc-plugin.php:2200
-#: includes/class-rmwc-plugin.php:2875
-#: includes/class-rmwc-plugin.php:2895
-#: includes/class-rmwc-plugin.php:3488
-#: includes/v2/modules/class-rmwc-v2-documents.php:414
-#: includes/v2/modules/class-rmwc-v2-documents.php:647
-#: includes/v2/modules/class-rmwc-v2-workflow.php:516
+#: includes/class-rmwc-plugin.php:1826 includes/class-rmwc-plugin.php:2200 includes/class-rmwc-plugin.php:2875 includes/class-rmwc-plugin.php:2895 includes/class-rmwc-plugin.php:3488 includes/v2/modules/class-rmwc-v2-documents.php:414 includes/v2/modules/class-rmwc-v2-documents.php:647 includes/v2/modules/class-rmwc-v2-workflow.php:516
 msgid "Return"
 msgstr "Rückgabe"
 
 #. translators: 1: Number of rental days. 2: Pricing label.
-#: includes/class-rmwc-plugin.php:1828
-#: includes/class-rmwc-plugin.php:2202
+#: includes/class-rmwc-plugin.php:1828 includes/class-rmwc-plugin.php:2202
 msgid "Rental duration"
 msgstr "Mietdauer"
 
 #. translators: 1: Number of rental days. 2: Pricing label.
-#: includes/class-rmwc-plugin.php:1828
-#: includes/class-rmwc-plugin.php:2202
+#: includes/class-rmwc-plugin.php:1828 includes/class-rmwc-plugin.php:2202
 #, php-format
 msgid "%1$d Rental day(s) – %2$s"
 msgstr "%1$d Miettag(e) – %2$s"
 
 #. translators: %s: Localized delivery distance.
-#: includes/class-rmwc-plugin.php:1839
-#: includes/class-rmwc-plugin.php:2215
+#: includes/class-rmwc-plugin.php:1839 includes/class-rmwc-plugin.php:2215
 #, php-format
 msgid "%s km per trip"
 msgstr "%s km je Fahrt"
@@ -959,9 +865,7 @@ msgstr "%s km je Fahrt"
 msgid "– Round trip"
 msgstr "– Hin- und Rückfahrt"
 
-#: includes/class-rmwc-plugin.php:1847
-#: includes/v2/modules/class-rmwc-v2-documents.php:417
-#: includes/v2/modules/class-rmwc-v2-documents.php:653
+#: includes/class-rmwc-plugin.php:1847 includes/v2/modules/class-rmwc-v2-documents.php:417 includes/v2/modules/class-rmwc-v2-documents.php:653
 msgid "Delivery/collection address"
 msgstr "Liefer-/Abholadresse"
 
@@ -1012,10 +916,7 @@ msgid "The delivery zone of the rental item is no longer valid. Please reconfigu
 msgstr "Die Lieferzone des Mietartikels ist nicht mehr gültig. Bitte Artikel neu konfigurieren."
 
 #. translators: %s: Rental product name.
-#: includes/class-rmwc-plugin.php:2062
-#: includes/class-rmwc-plugin.php:2132
-#: includes/class-rmwc-plugin.php:3388
-#: includes/v2/modules/class-rmwc-v2-documents.php:1075
+#: includes/class-rmwc-plugin.php:2062 includes/class-rmwc-plugin.php:2132 includes/class-rmwc-plugin.php:3388 includes/v2/modules/class-rmwc-v2-documents.php:1075
 msgid "Rental item"
 msgstr "Mietartikel"
 
@@ -1037,8 +938,7 @@ msgstr "Kaution – %s"
 msgid "%s: There is not enough stock available for at least one selected period."
 msgstr "%s: Für mindestens einen gewählten Zeitraum ist nicht mehr genügend Bestand verfügbar."
 
-#: includes/class-rmwc-plugin.php:2189
-#: includes/class-rmwc-plugin.php:2190
+#: includes/class-rmwc-plugin.php:2189 includes/class-rmwc-plugin.php:2190
 msgid "Rental day"
 msgstr "Miettag"
 
@@ -1059,8 +959,7 @@ msgid "Rental start"
 msgstr "Mietbeginn"
 
 #. translators: %s: Localized delivery distance.
-#: includes/class-rmwc-plugin.php:2215
-#: includes/class-rmwc-plugin.php:3116
+#: includes/class-rmwc-plugin.php:2215 includes/class-rmwc-plugin.php:3116
 msgid "Delivery distance"
 msgstr "Lieferentfernung"
 
@@ -1068,33 +967,19 @@ msgstr "Lieferentfernung"
 msgid "Delivery/pickup address"
 msgstr "Liefer-/Abholadresse"
 
-#: includes/class-rmwc-plugin.php:2223
-#: includes/v2/modules/class-rmwc-v2-integrations.php:212
-#: includes/v2/modules/class-rmwc-v2-integrations.php:506
+#: includes/class-rmwc-plugin.php:2223 includes/v2/modules/class-rmwc-v2-integrations.php:212 includes/v2/modules/class-rmwc-v2-integrations.php:506
 msgid "Security deposit method"
 msgstr "Kautionshinterlegung"
 
-#: includes/class-rmwc-plugin.php:2224
-#: includes/v2/modules/class-rmwc-v2-deposits.php:353
-#: includes/v2/modules/class-rmwc-v2-documents.php:465
-#: includes/v2/modules/class-rmwc-v2-integrations.php:221
-#: includes/v2/modules/class-rmwc-v2-integrations.php:308
-#: includes/v2/modules/class-rmwc-v2-integrations.php:500
-#: includes/v2/modules/class-rmwc-v2-integrations.php:510
+#: includes/class-rmwc-plugin.php:2224 includes/v2/modules/class-rmwc-v2-deposits.php:353 includes/v2/modules/class-rmwc-v2-documents.php:465 includes/v2/modules/class-rmwc-v2-integrations.php:221 includes/v2/modules/class-rmwc-v2-integrations.php:308 includes/v2/modules/class-rmwc-v2-integrations.php:500 includes/v2/modules/class-rmwc-v2-integrations.php:510
 msgid "Transfer separately or deposit cash at collection"
 msgstr "Separat überweisen oder bei Abholung bar hinterlegen"
 
-#: includes/class-rmwc-plugin.php:2224
-#: includes/v2/modules/class-rmwc-v2-documents.php:466
-#: includes/v2/modules/class-rmwc-v2-integrations.php:222
-#: includes/v2/modules/class-rmwc-v2-integrations.php:309
-#: includes/v2/modules/class-rmwc-v2-integrations.php:501
-#: includes/v2/modules/class-rmwc-v2-integrations.php:511
+#: includes/class-rmwc-plugin.php:2224 includes/v2/modules/class-rmwc-v2-documents.php:466 includes/v2/modules/class-rmwc-v2-integrations.php:222 includes/v2/modules/class-rmwc-v2-integrations.php:309 includes/v2/modules/class-rmwc-v2-integrations.php:501 includes/v2/modules/class-rmwc-v2-integrations.php:511
 msgid "Provided online with the order"
 msgstr "Online mit der Bestellung hinterlegt"
 
-#: includes/class-rmwc-plugin.php:2235
-#: includes/v2/modules/class-rmwc-v2-deposits.php:561
+#: includes/class-rmwc-plugin.php:2235 includes/v2/modules/class-rmwc-v2-deposits.php:561
 msgid "Security deposit – "
 msgstr "Kaution – "
 
@@ -1107,8 +992,7 @@ msgid "Transport – "
 msgstr "Transport – "
 
 #. translators: %s: Booking validation error message.
-#: includes/class-rmwc-plugin.php:2270
-#: includes/class-rmwc-plugin.php:2284
+#: includes/class-rmwc-plugin.php:2270 includes/class-rmwc-plugin.php:2284
 #, php-format
 msgid "Rental booking stopped before payment – %s"
 msgstr "Vermietung: Bestellung vor Zahlung gestoppt – %s"
@@ -1153,8 +1037,7 @@ msgstr "Die Mietreservierung konnte nicht vollständig vorbereitet werden. Bitte
 msgid "Rental: unpaid online reservation automatically released after %d minutes."
 msgstr "Vermietung: Unbezahlte Online-Reservierung nach %d Minuten automatisch freigegeben."
 
-#: includes/class-rmwc-plugin.php:2608
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1013
+#: includes/class-rmwc-plugin.php:2608 includes/v2/modules/class-rmwc-v2-deposits.php:1013
 msgid "Rental security deposit"
 msgstr "Mietkaution"
 
@@ -1170,10 +1053,7 @@ msgstr "Kaution gesamt:"
 msgid "Open"
 msgstr "Offen"
 
-#: includes/class-rmwc-plugin.php:2631
-#: includes/v2/modules/class-rmwc-v2-documents.php:603
-#: includes/v2/modules/class-rmwc-v2-documents.php:666
-#: includes/v2/modules/class-rmwc-v2-workflow.php:645
+#: includes/class-rmwc-plugin.php:2631 includes/v2/modules/class-rmwc-v2-documents.php:603 includes/v2/modules/class-rmwc-v2-documents.php:666 includes/v2/modules/class-rmwc-v2-workflow.php:645
 msgid "Received"
 msgstr "Erhalten"
 
@@ -1209,9 +1089,7 @@ msgstr "Grund für Einbehalt"
 msgid "No retention"
 msgstr "Kein Einbehalt"
 
-#: includes/class-rmwc-plugin.php:2638
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1080
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1330
+#: includes/class-rmwc-plugin.php:2638 includes/v2/modules/class-rmwc-v2-deposits.php:1080 includes/v2/modules/class-rmwc-v2-deposits.php:1330
 msgid "Damage"
 msgstr "Beschädigung"
 
@@ -1219,15 +1097,11 @@ msgstr "Beschädigung"
 msgid "Insufficient cleaning / cleaning costs"
 msgstr "Nicht korrekt gereinigt / Reinigungsaufwand"
 
-#: includes/class-rmwc-plugin.php:2638
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1082
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1332
+#: includes/class-rmwc-plugin.php:2638 includes/v2/modules/class-rmwc-v2-deposits.php:1082 includes/v2/modules/class-rmwc-v2-deposits.php:1332
 msgid "Loss / non-return"
 msgstr "Verlust / Nichtrückgabe"
 
-#: includes/class-rmwc-plugin.php:2638
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1083
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1333
+#: includes/class-rmwc-plugin.php:2638 includes/v2/modules/class-rmwc-v2-deposits.php:1083 includes/v2/modules/class-rmwc-v2-deposits.php:1333
 msgid "Other reason"
 msgstr "Sonstiger Grund"
 
@@ -1239,8 +1113,7 @@ msgstr "Rückzahlung/Abschluss am"
 msgid "Note / damage"
 msgstr "Notiz / Schaden"
 
-#: includes/class-rmwc-plugin.php:2689
-#: includes/class-rmwc-plugin.php:3081
+#: includes/class-rmwc-plugin.php:2689 includes/class-rmwc-plugin.php:3081
 msgid "Rentals"
 msgstr "Vermietungen"
 
@@ -1256,10 +1129,7 @@ msgstr "Erinnerung an Ihre Miete: %product%"
 msgid "Settings saved."
 msgstr "Einstellungen gespeichert."
 
-#: includes/class-rmwc-plugin.php:2748
-#: includes/class-rmwc-plugin.php:2917
-#: includes/class-rmwc-plugin.php:2952
-#: includes/v2/modules/class-rmwc-v2-workflow.php:755
+#: includes/class-rmwc-plugin.php:2748 includes/class-rmwc-plugin.php:2917 includes/class-rmwc-plugin.php:2952 includes/v2/modules/class-rmwc-v2-workflow.php:755
 msgid "Booking not found."
 msgstr "Buchung nicht gefunden."
 
@@ -1343,9 +1213,7 @@ msgstr "Die Buchung konnte nicht freigegeben werden."
 msgid "Booking/block released."
 msgstr "Buchung/Sperre freigegeben."
 
-#: includes/class-rmwc-plugin.php:2977
-#: includes/class-rmwc-plugin.php:3023
-#: includes/v2/modules/class-rmwc-v2-inventory.php:120
+#: includes/class-rmwc-plugin.php:2977 includes/class-rmwc-plugin.php:3023 includes/v2/modules/class-rmwc-v2-inventory.php:120
 msgid "Please select a valid rental product."
 msgstr "Bitte ein gültiges Mietprodukt auswählen."
 
@@ -1353,8 +1221,7 @@ msgstr "Bitte ein gültiges Mietprodukt auswählen."
 msgid "Please enter a valid email address."
 msgstr "Bitte eine gültige E-Mail-Adresse angeben."
 
-#: includes/class-rmwc-plugin.php:3009
-#: includes/v2/modules/class-rmwc-v2-workflow.php:437
+#: includes/class-rmwc-plugin.php:3009 includes/v2/modules/class-rmwc-v2-workflow.php:437
 msgid "The equipment assignment could not be completed."
 msgstr "Die Gerätezuordnung konnte nicht abgeschlossen werden."
 
@@ -1374,8 +1241,7 @@ msgstr "Kalender & Buchungen"
 msgid "Equipment"
 msgstr "Geräte"
 
-#: includes/class-rmwc-plugin.php:3086
-#: includes/v2/modules/class-rmwc-v2-workflow.php:78
+#: includes/class-rmwc-plugin.php:3086 includes/v2/modules/class-rmwc-v2-workflow.php:78
 msgid "Handover & return"
 msgstr "Übergabe & Rückgabe"
 
@@ -1387,13 +1253,11 @@ msgstr "Mietbedingungen"
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: includes/class-rmwc-plugin.php:3110
-#: includes/class-rmwc-plugin.php:3380
+#: includes/class-rmwc-plugin.php:3110 includes/class-rmwc-plugin.php:3380
 msgid "Reminder for your rental: %product%"
 msgstr "Erinnerung an Ihre Miete: %product%"
 
-#: includes/class-rmwc-plugin.php:3111
-#: includes/class-rmwc-plugin.php:3381
+#: includes/class-rmwc-plugin.php:3111 includes/class-rmwc-plugin.php:3381
 msgid ""
 "Hello %name%,\n"
 "\n"
@@ -1467,8 +1331,7 @@ msgstr "Gespeicherten API-Schlüssel löschen"
 msgid "Reminder emails"
 msgstr "Erinnerungs-E-Mails"
 
-#: includes/class-rmwc-plugin.php:3126
-#: includes/v2/modules/class-rmwc-v2-terms.php:824
+#: includes/class-rmwc-plugin.php:3126 includes/v2/modules/class-rmwc-v2-terms.php:824
 msgid "Active"
 msgstr "Aktiv"
 
@@ -1540,8 +1403,7 @@ msgstr "Mietprodukt suchen…"
 msgid "Edit Booking #%d"
 msgstr "Buchung #%d bearbeiten"
 
-#: includes/class-rmwc-plugin.php:3207
-#: includes/class-rmwc-plugin.php:3311
+#: includes/class-rmwc-plugin.php:3207 includes/class-rmwc-plugin.php:3311
 msgid "Cancel"
 msgstr "Abbrechen"
 
@@ -1549,26 +1411,19 @@ msgstr "Abbrechen"
 msgid "This rental has already been handed over and can therefore no longer be re-dated afterwards. The history and protocols remain unchanged."
 msgstr "Diese Vermietung wurde bereits übergeben und kann deshalb nicht mehr nachträglich umdatiert werden. Die Historie und Protokolle bleiben unveränderlich."
 
-#: includes/class-rmwc-plugin.php:3218
-#: includes/class-rmwc-plugin.php:3268
+#: includes/class-rmwc-plugin.php:3218 includes/class-rmwc-plugin.php:3268
 msgid "From"
 msgstr "Von"
 
-#: includes/class-rmwc-plugin.php:3219
-#: includes/class-rmwc-plugin.php:3268
+#: includes/class-rmwc-plugin.php:3219 includes/class-rmwc-plugin.php:3268
 msgid "To"
 msgstr "Bis"
 
-#: includes/class-rmwc-plugin.php:3223
-#: includes/class-rmwc-plugin.php:3254
+#: includes/class-rmwc-plugin.php:3223 includes/class-rmwc-plugin.php:3254
 msgid "Pick-up date"
 msgstr "Abholdatum"
 
-#: includes/class-rmwc-plugin.php:3228
-#: includes/class-rmwc-plugin.php:3255
-#: includes/class-rmwc-plugin.php:3269
-#: includes/class-rmwc-plugin.php:3287
-#: includes/class-rmwc-plugin.php:3489
+#: includes/class-rmwc-plugin.php:3228 includes/class-rmwc-plugin.php:3255 includes/class-rmwc-plugin.php:3269 includes/class-rmwc-plugin.php:3287 includes/class-rmwc-plugin.php:3489
 msgid "Number"
 msgstr "Anzahl"
 
@@ -1580,20 +1435,15 @@ msgstr "Anzahl:"
 msgid "The quantity of an already paid order cannot be changed here."
 msgstr "Die Menge einer bereits bezahlten Bestellung kann hier nicht geändert werden."
 
-#: includes/class-rmwc-plugin.php:3234
-#: includes/class-rmwc-plugin.php:3256
+#: includes/class-rmwc-plugin.php:3234 includes/class-rmwc-plugin.php:3256
 msgid "Customer name"
 msgstr "Kundenname"
 
-#: includes/class-rmwc-plugin.php:3235
-#: includes/class-rmwc-plugin.php:3257
-#: includes/class-rmwc-plugin.php:3491
+#: includes/class-rmwc-plugin.php:3235 includes/class-rmwc-plugin.php:3257 includes/class-rmwc-plugin.php:3491
 msgid "E-Mail"
 msgstr "E-Mail-Adresse"
 
-#: includes/class-rmwc-plugin.php:3238
-#: includes/class-rmwc-plugin.php:3258
-#: includes/class-rmwc-plugin.php:3492
+#: includes/class-rmwc-plugin.php:3238 includes/class-rmwc-plugin.php:3258 includes/class-rmwc-plugin.php:3492
 msgid "Note"
 msgstr "Notiz"
 
@@ -1645,39 +1495,23 @@ msgstr "ID"
 msgid "Source"
 msgstr "Quelle"
 
-#: includes/class-rmwc-plugin.php:3253
-#: includes/class-rmwc-plugin.php:3267
-#: includes/class-rmwc-plugin.php:3287
-#: includes/class-rmwc-plugin.php:3486
-#: includes/v2/modules/class-rmwc-v2-inventory.php:190
+#: includes/class-rmwc-plugin.php:3253 includes/class-rmwc-plugin.php:3267 includes/class-rmwc-plugin.php:3287 includes/class-rmwc-plugin.php:3486 includes/v2/modules/class-rmwc-v2-inventory.php:190
 msgid "Product"
 msgstr "Produkt"
 
-#: includes/class-rmwc-plugin.php:3287
-#: includes/v2/modules/class-rmwc-v2-workflow.php:576
+#: includes/class-rmwc-plugin.php:3287 includes/v2/modules/class-rmwc-v2-workflow.php:576
 msgid "Period"
 msgstr "Zeitraum"
 
-#: includes/class-rmwc-plugin.php:3287
-#: includes/class-rmwc-plugin.php:3387
+#: includes/class-rmwc-plugin.php:3287 includes/class-rmwc-plugin.php:3387
 msgid "Customer"
 msgstr "Kunde"
 
-#: includes/class-rmwc-plugin.php:3287
-#: includes/class-rmwc-plugin.php:3493
-#: includes/v2/modules/class-rmwc-v2-documents.php:352
-#: includes/v2/modules/class-rmwc-v2-documents.php:598
-#: includes/v2/modules/class-rmwc-v2-documents.php:640
-#: includes/v2/modules/class-rmwc-v2-workflow.php:483
+#: includes/class-rmwc-plugin.php:3287 includes/class-rmwc-plugin.php:3493 includes/v2/modules/class-rmwc-v2-documents.php:352 includes/v2/modules/class-rmwc-v2-documents.php:598 includes/v2/modules/class-rmwc-v2-documents.php:640 includes/v2/modules/class-rmwc-v2-workflow.php:483
 msgid "Order"
 msgstr "Bestellung"
 
-#: includes/class-rmwc-plugin.php:2630
-#: includes/class-rmwc-plugin.php:3287
-#: includes/v2/modules/class-rmwc-v2-inventory.php:162
-#: includes/v2/modules/class-rmwc-v2-inventory.php:193
-#: includes/v2/modules/class-rmwc-v2-terms.php:817
-#: includes/v2/modules/class-rmwc-v2-workflow.php:485
+#: includes/class-rmwc-plugin.php:2630 includes/class-rmwc-plugin.php:3287 includes/v2/modules/class-rmwc-v2-inventory.php:162 includes/v2/modules/class-rmwc-v2-inventory.php:193 includes/v2/modules/class-rmwc-v2-terms.php:817 includes/v2/modules/class-rmwc-v2-workflow.php:485
 msgid "Status"
 msgstr "Status"
 
@@ -1685,8 +1519,7 @@ msgstr "Status"
 msgid "No bookings yet."
 msgstr "Noch keine Buchungen."
 
-#: includes/class-rmwc-plugin.php:3306
-#: includes/v2/modules/class-rmwc-v2-inventory.php:213
+#: includes/class-rmwc-plugin.php:3306 includes/v2/modules/class-rmwc-v2-inventory.php:213
 msgid "Edit"
 msgstr "Bearbeiten"
 
@@ -1698,13 +1531,11 @@ msgstr "Diese Bestellbuchung wirklich stornieren? Die WooCommerce-Bestellung sel
 msgid "Really delete this entry permanently?"
 msgstr "Diesen Eintrag wirklich dauerhaft löschen?"
 
-#: includes/class-rmwc-plugin.php:3311
-#: includes/v2/modules/class-rmwc-v2-inventory.php:218
+#: includes/class-rmwc-plugin.php:3311 includes/v2/modules/class-rmwc-v2-inventory.php:218
 msgid "Delete"
 msgstr "Löschen"
 
-#: includes/class-rmwc-plugin.php:3460
-#: includes/class-rmwc-plugin.php:3502
+#: includes/class-rmwc-plugin.php:3460 includes/class-rmwc-plugin.php:3502
 msgid "– rental bookings"
 msgstr " – Vermietungsbuchungen"
 
@@ -1712,8 +1543,7 @@ msgstr " – Vermietungsbuchungen"
 msgid "Rental bookings"
 msgstr "Vermietungsbuchungen"
 
-#: includes/class-rmwc-plugin.php:3490
-#: includes/v2/modules/class-rmwc-v2-documents.php:601
+#: includes/class-rmwc-plugin.php:3490 includes/v2/modules/class-rmwc-v2-documents.php:601
 msgid "Name"
 msgstr "Bezeichnung"
 
@@ -1761,10 +1591,7 @@ msgstr "Dokument zu Ihrer Miete #{order_number}"
 msgid "Document about your rental"
 msgstr "Dokument zu Ihrer Miete"
 
-#: includes/v2/modules/class-rmwc-v2-accessories.php:41
-#: includes/v2/modules/class-rmwc-v2-integrations.php:59
-#: includes/v2/modules/class-rmwc-v2-materials.php:677
-#: includes/v2/modules/class-rmwc-v2-materials.php:694
+#: includes/v2/modules/class-rmwc-v2-accessories.php:41 includes/v2/modules/class-rmwc-v2-integrations.php:59 includes/v2/modules/class-rmwc-v2-materials.php:677 includes/v2/modules/class-rmwc-v2-materials.php:694
 msgid "Rental accessories"
 msgstr "Miet-Zubehör"
 
@@ -1772,8 +1599,7 @@ msgstr "Miet-Zubehör"
 msgid "Use this product exclusively as an accessory of a rental item and do not offer it individually in the shop."
 msgstr "Dieses Produkt ausschließlich als Zubehör eines Mietartikels verwenden und nicht einzeln im Shop anbieten."
 
-#: includes/v2/modules/class-rmwc-v2-accessories.php:225
-#: includes/v2/modules/class-rmwc-v2-accessories.php:236
+#: includes/v2/modules/class-rmwc-v2-accessories.php:225 includes/v2/modules/class-rmwc-v2-accessories.php:236
 msgid "This rental accessory can only be selected together with the corresponding rental item."
 msgstr "Dieses Miet-Zubehör kann nur zusammen mit dem zugehörigen Mietartikel ausgewählt werden."
 
@@ -1819,8 +1645,7 @@ msgstr "Für die aktuell gewählte Zahlungsart wird die Kaution nicht online ein
 msgid "Security deposits paid online can be refunded after return using the original payment method if the payment gateway supports refunds."
 msgstr "Online hinterlegte Kautionen können nach der Rückgabe über die ursprüngliche Zahlungsart zurückgezahlt werden, sofern das Zahlungs-Gateway Rückerstattungen unterstützt."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:345
-#: includes/v2/modules/class-rmwc-v2-deposits.php:346
+#: includes/v2/modules/class-rmwc-v2-deposits.php:345 includes/v2/modules/class-rmwc-v2-deposits.php:346
 msgid "Deposit"
 msgstr "Kaution"
 
@@ -1862,8 +1687,7 @@ msgstr "Gemäß Mietbedingungen ist zusätzlich eine Kaution von %s zu hinterleg
 msgid "Invalid type of deposit."
 msgstr "Ungültige Art der Kautionshinterlegung."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:735
-#: includes/v2/modules/class-rmwc-v2-deposits.php:805
+#: includes/v2/modules/class-rmwc-v2-deposits.php:735 includes/v2/modules/class-rmwc-v2-deposits.php:805
 msgid "The deposit is being processed in another process. Please try again."
 msgstr "Die Kaution wird gerade in einem anderen Vorgang bearbeitet. Bitte erneut versuchen."
 
@@ -1871,39 +1695,27 @@ msgstr "Die Kaution wird gerade in einem anderen Vorgang bearbeitet. Bitte erneu
 msgid "There is no open deposit or the amount is invalid."
 msgstr "Es ist keine offene Kaution vorhanden bzw. der Betrag ist ungültig."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:747
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1055
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1205
+#: includes/v2/modules/class-rmwc-v2-deposits.php:747 includes/v2/modules/class-rmwc-v2-deposits.php:1055 includes/v2/modules/class-rmwc-v2-deposits.php:1205
 msgid "Cash"
 msgstr "Bar"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:748
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1055
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1206
+#: includes/v2/modules/class-rmwc-v2-deposits.php:748 includes/v2/modules/class-rmwc-v2-deposits.php:1055 includes/v2/modules/class-rmwc-v2-deposits.php:1206
 msgid "Separate transfer"
 msgstr "Separate Überweisung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:749
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1055
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1207
-#: includes/v2/modules/class-rmwc-v2-workflow.php:669
+#: includes/v2/modules/class-rmwc-v2-deposits.php:749 includes/v2/modules/class-rmwc-v2-deposits.php:1055 includes/v2/modules/class-rmwc-v2-deposits.php:1207 includes/v2/modules/class-rmwc-v2-workflow.php:669
 msgid "Other deposit method"
 msgstr "Sonstige Hinterlegung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:774
-#: includes/v2/modules/class-rmwc-v2-deposits.php:996
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1226
+#: includes/v2/modules/class-rmwc-v2-deposits.php:774 includes/v2/modules/class-rmwc-v2-deposits.php:996 includes/v2/modules/class-rmwc-v2-deposits.php:1226
 msgid "Deposit receipt for your rental"
 msgstr "Kautionsquittung zu Ihrer Vermietung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:775
-#: includes/v2/modules/class-rmwc-v2-deposits.php:997
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1227
+#: includes/v2/modules/class-rmwc-v2-deposits.php:775 includes/v2/modules/class-rmwc-v2-deposits.php:997 includes/v2/modules/class-rmwc-v2-deposits.php:1227
 msgid "Deposit received"
 msgstr "Kaution erhalten"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:776
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1228
+#: includes/v2/modules/class-rmwc-v2-deposits.php:776 includes/v2/modules/class-rmwc-v2-deposits.php:1228
 msgid "We confirm receipt of your security deposit. The receipt is attached."
 msgstr "Wir bestätigen den Erhalt Ihrer Kaution. Der Beleg ist angehängt."
 
@@ -1925,28 +1737,23 @@ msgstr "Ungültiger Grund für den verbleibenden Kautionsbetrag."
 msgid "In the case of a partial refund, it must be stated what happens to the remaining deposit amount."
 msgstr "Bei einer Teilrückzahlung muss angegeben werden, was mit dem verbleibenden Kautionsbetrag geschieht."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:831
-#: includes/v2/modules/class-rmwc-v2-workflow.php:695
+#: includes/v2/modules/class-rmwc-v2-deposits.php:831 includes/v2/modules/class-rmwc-v2-workflow.php:695
 msgid "Repayment of the balance is made later / separately"
 msgstr "Rückzahlung des Restbetrags erfolgt später / separat"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:832
-#: includes/v2/modules/class-rmwc-v2-workflow.php:696
+#: includes/v2/modules/class-rmwc-v2-deposits.php:832 includes/v2/modules/class-rmwc-v2-workflow.php:696
 msgid "Retention due to damage"
 msgstr "Einbehalt wegen Beschädigung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:833
-#: includes/v2/modules/class-rmwc-v2-workflow.php:697
+#: includes/v2/modules/class-rmwc-v2-deposits.php:833 includes/v2/modules/class-rmwc-v2-workflow.php:697
 msgid "Retention due to cleaning"
 msgstr "Einbehalt wegen Reinigung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:834
-#: includes/v2/modules/class-rmwc-v2-workflow.php:698
+#: includes/v2/modules/class-rmwc-v2-deposits.php:834 includes/v2/modules/class-rmwc-v2-workflow.php:698
 msgid "Retention due to loss / non-return"
 msgstr "Einbehalt wegen Verlust / Nichtrückgabe"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:835
-#: includes/v2/modules/class-rmwc-v2-workflow.php:699
+#: includes/v2/modules/class-rmwc-v2-deposits.php:835 includes/v2/modules/class-rmwc-v2-workflow.php:699
 msgid "Other withholding"
 msgstr "Sonstiger Einbehalt"
 
@@ -1958,19 +1765,15 @@ msgstr "Kaution bei Rückgabe noch nicht vollständig zurückgezahlt; der Restbe
 msgid "Cash / manual / separate"
 msgstr "Bar / manuell / separat"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:884
-#: includes/v2/modules/class-rmwc-v2-deposits.php:885
-#: includes/v2/modules/class-rmwc-v2-documents.php:588
+#: includes/v2/modules/class-rmwc-v2-deposits.php:884 includes/v2/modules/class-rmwc-v2-deposits.php:885 includes/v2/modules/class-rmwc-v2-documents.php:588
 msgid "Security deposit statement"
 msgstr "Kautionsabrechnung"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:884
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1382
+#: includes/v2/modules/class-rmwc-v2-deposits.php:884 includes/v2/modules/class-rmwc-v2-deposits.php:1382
 msgid "Refund of your security deposit"
 msgstr "Rückzahlung Ihrer Kaution"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:885
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1383
+#: includes/v2/modules/class-rmwc-v2-deposits.php:885 includes/v2/modules/class-rmwc-v2-deposits.php:1383
 msgid "Security deposit refunded"
 msgstr "Kaution zurückgezahlt"
 
@@ -1978,8 +1781,7 @@ msgstr "Kaution zurückgezahlt"
 msgid "The attached statement documents the refunded and retained portions of the security deposit."
 msgstr "Die angehängte Abrechnung dokumentiert den zurückgezahlten und den einbehaltenen Teil der Kaution."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:888
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1384
+#: includes/v2/modules/class-rmwc-v2-deposits.php:888 includes/v2/modules/class-rmwc-v2-deposits.php:1384
 msgid "We confirm the refund of your security deposit or partial security deposit. The refund receipt is attached."
 msgstr "Wir bestätigen die Rückzahlung Ihrer Kaution bzw. Teilkaution. Der Rückzahlungsbeleg ist angehängt."
 
@@ -2045,8 +1847,7 @@ msgstr "Nach Prüfung entsperren"
 msgid "Record security deposit separately"
 msgstr "Kaution separat erfassen"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1054
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1073
+#: includes/v2/modules/class-rmwc-v2-deposits.php:1054 includes/v2/modules/class-rmwc-v2-deposits.php:1073
 msgid "Amount"
 msgstr "Betrag"
 
@@ -2084,8 +1885,7 @@ msgstr "Grund für verbleibenden Einbehalt (optional)"
 msgid "No retention / further partial repayment follows"
 msgstr "Kein Einbehalt / weitere Teilrückzahlung folgt"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1081
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1331
+#: includes/v2/modules/class-rmwc-v2-deposits.php:1081 includes/v2/modules/class-rmwc-v2-deposits.php:1331
 msgid "Cleaning / not properly cleaned"
 msgstr "Reinigung / nicht ordnungsgemäß gereinigt"
 
@@ -2097,29 +1897,15 @@ msgstr "Notiz zum Einbehalt (optional)"
 msgid "Execute/confirm repayment"
 msgstr "Rückzahlung durchführen / bestätigen"
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1144
-#: includes/v2/modules/class-rmwc-v2-documents.php:1253
-#: includes/v2/modules/class-rmwc-v2-inventory.php:85
-#: includes/v2/modules/class-rmwc-v2-inventory.php:231
-#: includes/v2/modules/class-rmwc-v2-inventory.php:322
-#: includes/v2/modules/class-rmwc-v2-terms.php:775
-#: includes/v2/modules/class-rmwc-v2-terms.php:837
-#: includes/v2/modules/class-rmwc-v2-workflow.php:425
-#: includes/v2/modules/class-rmwc-v2-workflow.php:746
+#: includes/v2/modules/class-rmwc-v2-deposits.php:1144 includes/v2/modules/class-rmwc-v2-documents.php:1253 includes/v2/modules/class-rmwc-v2-inventory.php:85 includes/v2/modules/class-rmwc-v2-inventory.php:231 includes/v2/modules/class-rmwc-v2-inventory.php:322 includes/v2/modules/class-rmwc-v2-terms.php:775 includes/v2/modules/class-rmwc-v2-terms.php:837 includes/v2/modules/class-rmwc-v2-workflow.php:425 includes/v2/modules/class-rmwc-v2-workflow.php:746
 msgid "No permission."
 msgstr "Keine Berechtigung."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1148
-#: includes/v2/modules/class-rmwc-v2-documents.php:1258
-#: includes/v2/modules/class-rmwc-v2-inventory.php:235
-#: includes/v2/modules/class-rmwc-v2-inventory.php:327
-#: includes/v2/modules/class-rmwc-v2-terms.php:841
-#: includes/v2/modules/class-rmwc-v2-workflow.php:751
+#: includes/v2/modules/class-rmwc-v2-deposits.php:1148 includes/v2/modules/class-rmwc-v2-documents.php:1258 includes/v2/modules/class-rmwc-v2-inventory.php:235 includes/v2/modules/class-rmwc-v2-inventory.php:327 includes/v2/modules/class-rmwc-v2-terms.php:841 includes/v2/modules/class-rmwc-v2-workflow.php:751
 msgid "Security check failed."
 msgstr "Sicherheitsprüfung fehlgeschlagen."
 
-#: includes/v2/modules/class-rmwc-v2-deposits.php:1153
-#: includes/v2/modules/class-rmwc-v2-workflow.php:759
+#: includes/v2/modules/class-rmwc-v2-deposits.php:1153 includes/v2/modules/class-rmwc-v2-workflow.php:759
 msgid "Order not found."
 msgstr "Bestellung nicht gefunden."
 
@@ -2191,14 +1977,11 @@ msgstr "Vermietung: Eine korrigierte Vertragsfassung mit den ursprünglich akzep
 msgid "Rental contract – corrected version"
 msgstr "Mietvertrag – korrigierte Fassung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:349
-#: includes/v2/modules/class-rmwc-v2-documents.php:1016
-#: includes/v2/modules/class-rmwc-v2-documents.php:1311
+#: includes/v2/modules/class-rmwc-v2-documents.php:349 includes/v2/modules/class-rmwc-v2-documents.php:1016 includes/v2/modules/class-rmwc-v2-documents.php:1311
 msgid "Change in rental contract"
 msgstr "Mietvertragsänderung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:349
-#: includes/v2/modules/class-rmwc-v2-documents.php:1015
+#: includes/v2/modules/class-rmwc-v2-documents.php:349 includes/v2/modules/class-rmwc-v2-documents.php:1015
 msgid "Rental agreement"
 msgstr "Mietvertrag"
 
@@ -2206,9 +1989,7 @@ msgstr "Mietvertrag"
 msgid "Contract number"
 msgstr "Vertragsnummer"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:353
-#: includes/v2/modules/class-rmwc-v2-documents.php:1341
-#: includes/v2/modules/class-rmwc-v2-terms.php:817
+#: includes/v2/modules/class-rmwc-v2-documents.php:353 includes/v2/modules/class-rmwc-v2-documents.php:1341 includes/v2/modules/class-rmwc-v2-terms.php:817
 msgid "Created"
 msgstr "Erstellt"
 
@@ -2228,9 +2009,7 @@ msgstr "E-Mail:"
 msgid "Phone:"
 msgstr "Telefon:"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:400
-#: includes/v2/modules/class-rmwc-v2-documents.php:600
-#: includes/v2/modules/class-rmwc-v2-documents.php:644
+#: includes/v2/modules/class-rmwc-v2-documents.php:400 includes/v2/modules/class-rmwc-v2-documents.php:600 includes/v2/modules/class-rmwc-v2-documents.php:644
 msgid "Renter"
 msgstr "Mieter"
 
@@ -2262,30 +2041,19 @@ msgstr "Die Kaution ist eine rückzahlbare Sicherheitsleistung. Rückzahlung und
 msgid "Contractual basis / rental conditions"
 msgstr "Vertragsgrundlage / Mietbedingungen"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:481
-#: includes/v2/modules/class-rmwc-v2-terms.php:783
+#: includes/v2/modules/class-rmwc-v2-documents.php:481 includes/v2/modules/class-rmwc-v2-terms.php:783
 msgid "General rental conditions"
 msgstr "Allgemeine Mietbedingungen"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:481
-#: includes/v2/modules/class-rmwc-v2-documents.php:516
-#: includes/v2/modules/class-rmwc-v2-documents.php:546
-#: includes/v2/modules/class-rmwc-v2-terms.php:311
-#: includes/v2/modules/class-rmwc-v2-terms.php:817
+#: includes/v2/modules/class-rmwc-v2-documents.php:481 includes/v2/modules/class-rmwc-v2-documents.php:516 includes/v2/modules/class-rmwc-v2-documents.php:546 includes/v2/modules/class-rmwc-v2-terms.php:311 includes/v2/modules/class-rmwc-v2-terms.php:817
 msgid "Version"
 msgstr "Fassung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:483
-#: includes/v2/modules/class-rmwc-v2-documents.php:501
+#: includes/v2/modules/class-rmwc-v2-documents.php:483 includes/v2/modules/class-rmwc-v2-documents.php:501
 msgid "accepted"
 msgstr "akzeptiert"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:491
-#: includes/v2/modules/class-rmwc-v2-documents.php:534
-#: includes/v2/modules/class-rmwc-v2-documents.php:544
-#: includes/v2/modules/class-rmwc-v2-documents.php:645
-#: includes/v2/modules/class-rmwc-v2-workflow.php:482
-#: includes/v2/modules/class-rmwc-v2-workflow.php:574
+#: includes/v2/modules/class-rmwc-v2-documents.php:491 includes/v2/modules/class-rmwc-v2-documents.php:534 includes/v2/modules/class-rmwc-v2-documents.php:544 includes/v2/modules/class-rmwc-v2-documents.php:645 includes/v2/modules/class-rmwc-v2-workflow.php:482 includes/v2/modules/class-rmwc-v2-workflow.php:574
 msgid "Rental items"
 msgstr "Mietartikel"
 
@@ -2303,16 +2071,11 @@ msgstr "Die zum Bestellzeitpunkt akzeptierten allgemeinen und artikelspezifische
 msgid "Appendix: General rental conditions"
 msgstr "Anlage: Allgemeine Mietbedingungen"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:518
-#: includes/v2/modules/class-rmwc-v2-documents.php:549
-#: includes/v2/modules/class-rmwc-v2-documents.php:1063
-#: includes/v2/modules/class-rmwc-v2-documents.php:1080
+#: includes/v2/modules/class-rmwc-v2-documents.php:518 includes/v2/modules/class-rmwc-v2-documents.php:549 includes/v2/modules/class-rmwc-v2-documents.php:1063 includes/v2/modules/class-rmwc-v2-documents.php:1080
 msgid "Accepted on"
 msgstr "Akzeptiert am"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:522
-#: includes/v2/modules/class-rmwc-v2-documents.php:553
-#: includes/v2/modules/class-rmwc-v2-terms.php:817
+#: includes/v2/modules/class-rmwc-v2-documents.php:522 includes/v2/modules/class-rmwc-v2-documents.php:553 includes/v2/modules/class-rmwc-v2-terms.php:817
 msgid "checksum"
 msgstr "Prüfsumme"
 
@@ -2336,8 +2099,7 @@ msgstr "Diese Fassung ergänzt die beim ursprünglichen Dokument %s technisch ni
 msgid "Documented amendment of the contract"
 msgstr "Dokumentierte Vertragsänderung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:577
-#: includes/v2/modules/class-rmwc-v2-documents.php:641
+#: includes/v2/modules/class-rmwc-v2-documents.php:577 includes/v2/modules/class-rmwc-v2-documents.php:641
 msgid "Booking"
 msgstr "Buchung"
 
@@ -2349,13 +2111,11 @@ msgstr "Vorher"
 msgid "Current"
 msgstr "Jetzt"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:588
-#: includes/v2/modules/class-rmwc-v2-documents.php:1018
+#: includes/v2/modules/class-rmwc-v2-documents.php:588 includes/v2/modules/class-rmwc-v2-documents.php:1018
 msgid "Deposit repayment receipt"
 msgstr "Kautionsrückzahlungsquittung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:588
-#: includes/v2/modules/class-rmwc-v2-documents.php:1017
+#: includes/v2/modules/class-rmwc-v2-documents.php:588 includes/v2/modules/class-rmwc-v2-documents.php:1017
 msgid "Deposit receipt"
 msgstr "Kautionsquittung"
 
@@ -2379,9 +2139,7 @@ msgstr "Rückzahlung / Verrechnung"
 msgid "Security deposit received"
 msgstr "Erhaltene Kaution"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:603
-#: includes/v2/modules/class-rmwc-v2-documents.php:667
-#: includes/v2/modules/class-rmwc-v2-workflow.php:646
+#: includes/v2/modules/class-rmwc-v2-documents.php:603 includes/v2/modules/class-rmwc-v2-documents.php:667 includes/v2/modules/class-rmwc-v2-workflow.php:646
 msgid "Repaid"
 msgstr "Zurückgezahlt"
 
@@ -2393,8 +2151,7 @@ msgstr "Zahlungsart"
 msgid "Remaining / still open"
 msgstr "Verbleibend / noch offen"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:611
-#: includes/v2/modules/class-rmwc-v2-documents.php:669
+#: includes/v2/modules/class-rmwc-v2-documents.php:611 includes/v2/modules/class-rmwc-v2-documents.php:669
 msgid "Retentions"
 msgstr "Einbehalte"
 
@@ -2422,15 +2179,11 @@ msgstr "Dieser Beleg bestätigt den Erhalt der oben genannten rückzahlbaren Sic
 msgid "This document has been prepared electronically and requires no signature."
 msgstr "Dieser Beleg wurde elektronisch erstellt und bedarf keiner Unterschrift."
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:637
-#: includes/v2/modules/class-rmwc-v2-documents.php:1020
-#: includes/v2/modules/class-rmwc-v2-workflow.php:1060
+#: includes/v2/modules/class-rmwc-v2-documents.php:637 includes/v2/modules/class-rmwc-v2-documents.php:1020 includes/v2/modules/class-rmwc-v2-workflow.php:1060
 msgid "Return report"
 msgstr "Rückgabeprotokoll"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:637
-#: includes/v2/modules/class-rmwc-v2-documents.php:1019
-#: includes/v2/modules/class-rmwc-v2-workflow.php:961
+#: includes/v2/modules/class-rmwc-v2-documents.php:637 includes/v2/modules/class-rmwc-v2-documents.php:1019 includes/v2/modules/class-rmwc-v2-workflow.php:961
 msgid "Handover report"
 msgstr "Übergabeprotokoll"
 
@@ -2442,8 +2195,7 @@ msgstr "Protokollnummer"
 msgid "Documented on"
 msgstr "Dokumentiert am"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:665
-#: includes/v2/modules/class-rmwc-v2-workflow.php:644
+#: includes/v2/modules/class-rmwc-v2-documents.php:665 includes/v2/modules/class-rmwc-v2-workflow.php:644
 msgid "Required"
 msgstr "Erforderlich"
 
@@ -2473,28 +2225,23 @@ msgstr "Bereits vor der Übergabe im Inventar dokumentiert:"
 msgid "No known pre-existing damage or signs of wear stored in inventory."
 msgstr "Keine bekannten Vorschäden oder Gebrauchsspuren im Inventar hinterlegt."
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:706
-#: includes/v2/modules/class-rmwc-v2-workflow.php:96
+#: includes/v2/modules/class-rmwc-v2-documents.php:706 includes/v2/modules/class-rmwc-v2-workflow.php:96
 msgid "Return checklist"
 msgstr "Rückgabe-Checkliste"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:706
-#: includes/v2/modules/class-rmwc-v2-workflow.php:84
+#: includes/v2/modules/class-rmwc-v2-documents.php:706 includes/v2/modules/class-rmwc-v2-workflow.php:84
 msgid "Handover checklist"
 msgstr "Übergabe-Checkliste"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:710
-#: includes/v2/modules/class-rmwc-v2-workflow.php:617
+#: includes/v2/modules/class-rmwc-v2-documents.php:710 includes/v2/modules/class-rmwc-v2-workflow.php:617
 msgid "OK"
 msgstr "In Ordnung"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:711
-#: includes/v2/modules/class-rmwc-v2-workflow.php:618
+#: includes/v2/modules/class-rmwc-v2-documents.php:711 includes/v2/modules/class-rmwc-v2-workflow.php:618
 msgid "Deviation / missing"
 msgstr "Abweichung / fehlt"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:712
-#: includes/v2/modules/class-rmwc-v2-workflow.php:619
+#: includes/v2/modules/class-rmwc-v2-documents.php:712 includes/v2/modules/class-rmwc-v2-workflow.php:619
 msgid "Not applicable"
 msgstr "Nicht zutreffend"
 
@@ -2530,11 +2277,7 @@ msgstr "Temporäre PDF-Datei konnte nicht angelegt werden."
 msgid "This document cannot be downloaded."
 msgstr "Dieses Dokument kann nicht heruntergeladen werden."
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:934
-#: includes/v2/modules/class-rmwc-v2-documents.php:1006
-#: includes/v2/modules/class-rmwc-v2-documents.php:1320
-#: includes/v2/modules/class-rmwc-v2-documents.php:1336
-#: includes/v2/modules/class-rmwc-v2-documents.php:1351
+#: includes/v2/modules/class-rmwc-v2-documents.php:934 includes/v2/modules/class-rmwc-v2-documents.php:1006 includes/v2/modules/class-rmwc-v2-documents.php:1320 includes/v2/modules/class-rmwc-v2-documents.php:1336 includes/v2/modules/class-rmwc-v2-documents.php:1351
 msgid "Rental documents"
 msgstr "Mietdokumente"
 
@@ -2582,13 +2325,11 @@ msgstr "Akzeptierte Mietbedingungen"
 msgid "Rental conditions PDF could not be created."
 msgstr "Mietbedingungen-PDF konnte nicht angelegt werden."
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:1225
-#: includes/v2/modules/class-rmwc-v2-documents.php:1270
+#: includes/v2/modules/class-rmwc-v2-documents.php:1225 includes/v2/modules/class-rmwc-v2-documents.php:1270
 msgid "Your rental contract for your order #{order_number}"
 msgstr "Ihr Mietvertrag zu Ihrer Bestellung #{order_number}"
 
-#: includes/v2/modules/class-rmwc-v2-documents.php:1226
-#: includes/v2/modules/class-rmwc-v2-documents.php:1271
+#: includes/v2/modules/class-rmwc-v2-documents.php:1226 includes/v2/modules/class-rmwc-v2-documents.php:1271
 msgid "Rental contract and conditions"
 msgstr "Mietvertrag und Mietbedingungen"
 
@@ -2648,45 +2389,35 @@ msgstr "inkl. %s %% MwSt."
 msgid "%s %% VAT"
 msgstr "%s %% MwSt."
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:242
-#: includes/v2/modules/class-rmwc-v2-workflow.php:416
+#: includes/v2/modules/class-rmwc-v2-integrations.php:242 includes/v2/modules/class-rmwc-v2-workflow.php:416
 msgid "Reserved"
 msgstr "Reserviert"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:243
-#: includes/v2/modules/class-rmwc-v2-workflow.php:417
+#: includes/v2/modules/class-rmwc-v2-integrations.php:243 includes/v2/modules/class-rmwc-v2-workflow.php:417
 msgid "Handed over"
 msgstr "Übergeben"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:244
-#: includes/v2/modules/class-rmwc-v2-workflow.php:418
+#: includes/v2/modules/class-rmwc-v2-integrations.php:244 includes/v2/modules/class-rmwc-v2-workflow.php:418
 msgid "Returned"
 msgstr "Zurückgegeben"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:351
-#: includes/v2/modules/class-rmwc-v2-integrations.php:554
-#: includes/v2/modules/class-rmwc-v2-workflow.php:1143
+#: includes/v2/modules/class-rmwc-v2-integrations.php:351 includes/v2/modules/class-rmwc-v2-integrations.php:554 includes/v2/modules/class-rmwc-v2-workflow.php:1143
 msgid "Open handover"
 msgstr "Übergabe öffnen"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:351
-#: includes/v2/modules/class-rmwc-v2-integrations.php:554
-#: includes/v2/modules/class-rmwc-v2-workflow.php:1145
+#: includes/v2/modules/class-rmwc-v2-integrations.php:351 includes/v2/modules/class-rmwc-v2-integrations.php:554 includes/v2/modules/class-rmwc-v2-workflow.php:1145
 msgid "Open return"
 msgstr "Rückgabe öffnen"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:366
-#: includes/v2/modules/class-rmwc-v2-integrations.php:583
+#: includes/v2/modules/class-rmwc-v2-integrations.php:366 includes/v2/modules/class-rmwc-v2-integrations.php:583
 msgid "Rental: Period"
 msgstr "Vermietung: Zeitraum"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:367
-#: includes/v2/modules/class-rmwc-v2-integrations.php:584
+#: includes/v2/modules/class-rmwc-v2-integrations.php:367 includes/v2/modules/class-rmwc-v2-integrations.php:584
 msgid "Rental: Status"
 msgstr "Vermietung: Status"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:368
-#: includes/v2/modules/class-rmwc-v2-integrations.php:585
+#: includes/v2/modules/class-rmwc-v2-integrations.php:368 includes/v2/modules/class-rmwc-v2-integrations.php:585
 msgid "Rental: Equipment"
 msgstr "Vermietung: Geräte"
 
@@ -2694,14 +2425,11 @@ msgstr "Vermietung: Geräte"
 msgid "Rental: Transport"
 msgstr "Vermietung: Transport"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:370
-#: includes/v2/modules/class-rmwc-v2-integrations.php:586
+#: includes/v2/modules/class-rmwc-v2-integrations.php:370 includes/v2/modules/class-rmwc-v2-integrations.php:586
 msgid "Rental: Security deposit"
 msgstr "Vermietung: Kaution"
 
-#: includes/v2/modules/class-rmwc-v2-integrations.php:371
-#: includes/v2/modules/class-rmwc-v2-integrations.php:403
-#: includes/v2/modules/class-rmwc-v2-integrations.php:587
+#: includes/v2/modules/class-rmwc-v2-integrations.php:371 includes/v2/modules/class-rmwc-v2-integrations.php:403 includes/v2/modules/class-rmwc-v2-integrations.php:587
 msgid "Rental: Action"
 msgstr "Vermietung: Aktion"
 
@@ -2723,8 +2451,7 @@ msgstr "Mietgeräte"
 msgid "Rental action"
 msgstr "Mietaktion"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:40
-#: includes/v2/modules/class-rmwc-v2-workflow.php:717
+#: includes/v2/modules/class-rmwc-v2-inventory.php:40 includes/v2/modules/class-rmwc-v2-workflow.php:717
 msgid "Available"
 msgstr "Verfügbar"
 
@@ -2732,19 +2459,15 @@ msgstr "Verfügbar"
 msgid "Rented"
 msgstr "Vermietet"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:42
-#: includes/v2/modules/class-rmwc-v2-workflow.php:718
+#: includes/v2/modules/class-rmwc-v2-inventory.php:42 includes/v2/modules/class-rmwc-v2-workflow.php:718
 msgid "Cleaning / testing"
 msgstr "Reinigung / Prüfung"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:43
-#: includes/v2/modules/class-rmwc-v2-inventory.php:195
-#: includes/v2/modules/class-rmwc-v2-workflow.php:719
+#: includes/v2/modules/class-rmwc-v2-inventory.php:43 includes/v2/modules/class-rmwc-v2-inventory.php:195 includes/v2/modules/class-rmwc-v2-workflow.php:719
 msgid "Maintenance"
 msgstr "Wartung"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:44
-#: includes/v2/modules/class-rmwc-v2-workflow.php:720
+#: includes/v2/modules/class-rmwc-v2-inventory.php:44 includes/v2/modules/class-rmwc-v2-workflow.php:720
 msgid "Defective"
 msgstr "Defekt"
 
@@ -2796,8 +2519,7 @@ msgstr "Die Geräteänderung konnte nicht sicher in der Datenbank gespeichert we
 msgid "Edit equipment"
 msgstr "Gerät bearbeiten"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:133
-#: includes/v2/modules/class-rmwc-v2-inventory.php:182
+#: includes/v2/modules/class-rmwc-v2-inventory.php:133 includes/v2/modules/class-rmwc-v2-inventory.php:182
 msgid "Add equipment"
 msgstr "Gerät anlegen"
 
@@ -2821,8 +2543,7 @@ msgstr "Mietprodukt suchen…"
 msgid "Inventory number"
 msgstr "Inventarnummer"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:160
-#: includes/v2/modules/class-rmwc-v2-inventory.php:192
+#: includes/v2/modules/class-rmwc-v2-inventory.php:160 includes/v2/modules/class-rmwc-v2-inventory.php:192
 msgid "Serial number"
 msgstr "Seriennummer"
 
@@ -2850,8 +2571,7 @@ msgstr "Interne Notiz"
 msgid "Save Changes"
 msgstr "Änderungen speichern"
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:187
-#: includes/v2/modules/class-rmwc-v2-inventory.php:191
+#: includes/v2/modules/class-rmwc-v2-inventory.php:187 includes/v2/modules/class-rmwc-v2-inventory.php:191
 msgid "Inventory"
 msgstr "Inventar"
 
@@ -2871,8 +2591,7 @@ msgstr "Noch keine Geräte erfasst."
 msgid "Really delete device? Already used devices are only archived for security reasons."
 msgstr "Gerät wirklich löschen? Bereits verwendete Geräte werden aus Sicherheitsgründen nur archiviert."
 
-#: includes/v2/modules/class-rmwc-v2-inventory.php:281
-#: includes/v2/modules/class-rmwc-v2-inventory.php:331
+#: includes/v2/modules/class-rmwc-v2-inventory.php:281 includes/v2/modules/class-rmwc-v2-inventory.php:331
 msgid "Device not found."
 msgstr "Gerät nicht gefunden."
 
@@ -2900,10 +2619,7 @@ msgstr "Mehrfachauswahl – mehrere Optionen möglich"
 msgid "+ Add accessories"
 msgstr "+ Zubehör hinzufügen"
 
-#: includes/v2/modules/class-rmwc-v2-materials.php:182
-#: includes/v2/modules/class-rmwc-v2-materials.php:218
-#: includes/v2/modules/class-rmwc-v2-workflow.php:89
-#: includes/v2/modules/class-rmwc-v2-workflow.php:101
+#: includes/v2/modules/class-rmwc-v2-materials.php:182 includes/v2/modules/class-rmwc-v2-materials.php:218 includes/v2/modules/class-rmwc-v2-workflow.php:89 includes/v2/modules/class-rmwc-v2-workflow.php:101
 msgid "×"
 msgstr "×"
 
@@ -3093,13 +2809,11 @@ msgstr "Ergänzende Mietbedingungen – %1$s (Version %2$s)"
 msgid "Please confirm the rental conditions."
 msgstr "Bitte bestätigen Sie die Mietbedingungen."
 
-#: includes/v2/modules/class-rmwc-v2-terms.php:750
-#: includes/v2/modules/class-rmwc-v2-terms.php:760
+#: includes/v2/modules/class-rmwc-v2-terms.php:750 includes/v2/modules/class-rmwc-v2-terms.php:760
 msgid "General rental conditions:"
 msgstr "Allgemeine Mietbedingungen:"
 
-#: includes/v2/modules/class-rmwc-v2-terms.php:754
-#: includes/v2/modules/class-rmwc-v2-terms.php:763
+#: includes/v2/modules/class-rmwc-v2-terms.php:754 includes/v2/modules/class-rmwc-v2-terms.php:763
 msgid "Additional rental conditions:"
 msgstr "Ergänzende Mietbedingungen:"
 
@@ -3147,13 +2861,11 @@ msgstr "Die allgemeinen Mietbedingungen sind zu groß. Bitte kürzen Sie den Inh
 msgid "Define product-specific checklist items. Completed handovers and returns store the confirmed items in an immutable PDF report."
 msgstr "Produktspezifische Checklistenpunkte festlegen. Beim Abschluss einer Übergabe oder Rückgabe werden die bestätigten Punkte unveränderlich im jeweiligen PDF-Protokoll gespeichert."
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:85
-#: includes/v2/modules/class-rmwc-v2-workflow.php:97
+#: includes/v2/modules/class-rmwc-v2-workflow.php:85 includes/v2/modules/class-rmwc-v2-workflow.php:97
 msgid "+ Add checkpoint"
 msgstr "+ Checklistenpunkt hinzufügen"
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:89
-#: includes/v2/modules/class-rmwc-v2-workflow.php:101
+#: includes/v2/modules/class-rmwc-v2-workflow.php:89 includes/v2/modules/class-rmwc-v2-workflow.php:101
 msgid "Remove checkpoint"
 msgstr "Checklistenpunkt entfernen"
 
@@ -3203,13 +2915,11 @@ msgstr "Rückgabe wurde dokumentiert."
 msgid "Please confirm or assess every checklist item."
 msgstr "Bitte alle Checklistenpunkte vollständig bestätigen oder bewerten."
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:435
-#: includes/v2/modules/class-rmwc-v2-workflow.php:783
+#: includes/v2/modules/class-rmwc-v2-workflow.php:435 includes/v2/modules/class-rmwc-v2-workflow.php:783
 msgid "A description is required for \"Deviation / missing\"."
 msgstr "Bei „Abweichung / fehlt“ muss eine Beschreibung hinterlegt werden."
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:436
-#: includes/v2/modules/class-rmwc-v2-workflow.php:814
+#: includes/v2/modules/class-rmwc-v2-workflow.php:436 includes/v2/modules/class-rmwc-v2-workflow.php:814
 msgid "The signature could not be processed."
 msgstr "Die Unterschrift konnte nicht verarbeitet werden."
 
@@ -3225,8 +2935,7 @@ msgstr "Die Kautionsbuchung konnte nicht abgeschlossen werden. Bitte erneut vers
 msgid "Please complete the deposit statement in full. If less than the deposit deposited is refunded, it is necessary to specify what happens to the balance."
 msgstr "Bitte die Kautionsabrechnung vollständig ausfüllen. Wird weniger als die hinterlegte Kaution zurückgezahlt, muss angegeben werden, was mit dem Restbetrag geschieht."
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:441
-#: includes/v2/modules/class-rmwc-v2-workflow.php:544
+#: includes/v2/modules/class-rmwc-v2-workflow.php:441 includes/v2/modules/class-rmwc-v2-workflow.php:544
 msgid "This step is not available for the current status."
 msgstr "Dieser Arbeitsschritt ist für den aktuellen Status nicht verfügbar."
 
@@ -3444,8 +3153,7 @@ msgstr "Die Unterschrift dient der Dokumentation des Übergabe-/Rückgabevorgang
 msgid "Please evaluate each checkpoint."
 msgstr "Bitte jeden Checklistenpunkt bewerten."
 
-#: includes/v2/modules/class-rmwc-v2-workflow.php:798
-#: includes/v2/modules/class-rmwc-v2-workflow.php:802
+#: includes/v2/modules/class-rmwc-v2-workflow.php:798 includes/v2/modules/class-rmwc-v2-workflow.php:802
 msgid "Please confirm all checkpoints."
 msgstr "Bitte alle Checklistenpunkte bestätigen."
 
@@ -3529,12 +3237,18 @@ msgstr "Berechne …"
 msgid "Blocked period created."
 msgstr "Sperrzeit angelegt."
 
-#: includes/v2/class-rmwc-pdf.php:82
-#: includes/v2/class-rmwc-pdf.php:320
+#: includes/v2/class-rmwc-pdf.php:82 includes/v2/class-rmwc-pdf.php:320
 msgid "Documentation signature"
 msgstr "Dokumentationsunterschrift"
 
-#: includes/v2/class-rmwc-pdf.php:88
-#: includes/v2/class-rmwc-pdf.php:339
+#: includes/v2/class-rmwc-pdf.php:88 includes/v2/class-rmwc-pdf.php:339
 msgid "Page"
 msgstr "Seite"
+
+#: includes/class-secrets.php:30 includes/class-secrets.php:42
+msgid "Secure key storage is unavailable. Configure the API key in wp-config.php."
+msgstr "Sichere Schlüsselspeicherung ist nicht verfügbar. Den API-Schlüssel in wp-config.php hinterlegen."
+
+#: includes/class-secrets.php:62
+msgid "The saved API key needs attention. Check encryption support and re-enter the key after changing WordPress salts, or configure it in wp-config.php."
+msgstr "Der gespeicherte API-Schlüssel muss geprüft werden. Verschlüsselungsunterstützung prüfen und nach Änderung der WordPress-Salts den Schlüssel erneut eingeben oder in wp-config.php hinterlegen."
