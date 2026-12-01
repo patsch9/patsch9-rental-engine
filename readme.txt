@@ -4,7 +4,7 @@ Tags: woocommerce, rental, booking, deposits, inventory
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 2026.10.4
+Stable tag: 2026.12.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,11 @@ No. Accessories configured as rental-bound items are offered only in connection 
 The plugin handles refundable deposits separately from normal rental pricing. The legal and tax treatment remains the responsibility of the site operator.
 
 == Changelog ==
+
+= 2026.12.1 =
+* Stability and security fixes for reservation, pickup and invoice workflows.
+* Encrypted storage for API keys; existing wp-config.php constants remain supported.
+* Expanded PHP compatibility, scheduled version profiles and integration checks of release packages.
 
 = 2026.11.1 =
 * Normalize rental order-item metadata during administrator booking changes and restore the exact previous metadata on rollback.

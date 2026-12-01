@@ -5,6 +5,8 @@ jQuery(function($){
   const t = (key,fallback) => (RMWCData.strings && Object.prototype.hasOwnProperty.call(RMWCData.strings,key)) ? RMWCData.strings[key] : fallback;
 
   const cal = $('#rmwc-calendar');
+  const escapeAttr = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+  const selectionStatus = $('<p class="rmwc-calendar-status screen-reader-text" aria-live="polite" aria-atomic="true"></p>').insertAfter(cal);
   const startInput = $('#rmwc_start_date');
   const endInput = $('#rmwc_end_date');
   let view = new Date();
@@ -158,14 +160,25 @@ jQuery(function($){
         disabled=!allowedStart(d);
         if(dayBlocked(rules.blockedPickupDays,d)) title=t('noPickupThisWeekday','No pickup or rental start on this weekday');
       }
-      html+=`<button type="button" class="${cls}" data-date="${s}" ${disabled?'disabled':''} ${title?`title="${title}"`:''}>${day}</button>`;
+      const selected = !!((start && s === iso(start)) || (end && s === iso(end)));
+      const label = d.toLocaleDateString(RMWCData.locale || 'en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+      html+=`<button type="button" class="${cls}" data-date="${s}" aria-label="${escapeAttr(label + (title ? ', ' + title : ''))}" aria-pressed="${selected}" ${disabled?'disabled':''} ${title?`title="${escapeAttr(title)}"`:''}>${day}</button>`;
     }
     html+='</div></div>';
     return html;
   }
 
   function render(){
-    cal.html(`<div class="rmwc-cal-head"><button type="button" class="rmwc-prev" aria-label="${t('previousMonth','Previous month')}">‹</button><span class="rmwc-cal-legend"><span class="rmwc-dot"></span>${t('partiallyBooked','partially booked')}</span><button type="button" class="rmwc-next" aria-label="${t('nextMonth','Next month')}">›</button></div><div class="rmwc-months">${renderMonth(view)}${renderMonth(new Date(view.getFullYear(),view.getMonth()+1,1))}</div>`);
+    const active = document.activeElement;
+    const focusedDate = cal[0].contains(active) ? active.dataset.date : '';
+    const focusedNav = cal[0].contains(active) && active.classList.contains('rmwc-prev') ? '.rmwc-prev' : '.rmwc-next';
+    const hadFocus = cal[0].contains(active);
+    cal.html(`<div class="rmwc-cal-head"><button type="button" class="rmwc-prev" aria-label="${escapeAttr(t('previousMonth','Previous month'))}">‹</button><span class="rmwc-cal-legend"><span class="rmwc-dot"></span>${t('partiallyBooked','partially booked')}</span><button type="button" class="rmwc-next" aria-label="${escapeAttr(t('nextMonth','Next month'))}">›</button></div><div class="rmwc-months">${renderMonth(view)}${renderMonth(new Date(view.getFullYear(),view.getMonth()+1,1))}</div>`);
+    selectionStatus.text([start, end].filter(Boolean).map(date => date.toLocaleDateString(RMWCData.locale || 'en-US', { dateStyle: 'full' })).join(' – '));
+    if (hadFocus) {
+      const target = focusedDate ? cal.find('[data-date="' + focusedDate + '"]:not(:disabled)')[0] : cal.find(focusedNav)[0];
+      (target || cal.find(focusedNav)[0]).focus();
+    }
   }
 
   cal.on('click','.rmwc-prev',()=>{ view=new Date(view.getFullYear(),view.getMonth()-1,1); fetchAvailability(); });

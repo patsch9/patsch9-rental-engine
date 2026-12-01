@@ -141,3 +141,6 @@
 .rmwc-accessory-qty-control input::-webkit-inner-spin-button,.rmwc-accessory-qty-control input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .rmwc-accessory-card:not(.is-selected) .rmwc-accessory-quantity{opacity:.5}
 @media(max-width:600px){.rmwc-accessory-group{padding:12px}.rmwc-accessory-slider-nav{display:none}.rmwc-accessory-card{flex-basis:84vw;max-width:290px}}
+
+.rmwc-rental-box .rmwc-cal-day:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@media(max-width:600px){.rmwc-rental-box .rmwc-months>.rmwc-month:nth-child(2){display:none}}
