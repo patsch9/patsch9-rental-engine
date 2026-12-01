@@ -18,7 +18,7 @@ Ausgangsstand des main-Branches dokumentiert, vorhandene Prüfungen ausgeführt 
 
 ## Gemeinsame Findings
 
-- ALL-01: HPOS-/Block-Deklarationen vervollständigt. Ein Versionsheader allein gilt nicht als Kompatibilitätsnachweis; das Produktionsprofil prüft WordPress 7.1.5/WooCommerce 11.3.1.
+- ALL-01: HPOS-/Block-Deklarationen vervollständigt; WC tested up to nach erfolgreicher Prüfung auf 11.3.1 aktualisiert. Das Produktionsprofil prüft WordPress 7.1.5/WooCommerce 11.3.1.
 - ALL-02: Syntax-/Domänentests umfassen zusätzlich PHP 8.5/8.6. Die bisherigen Mindestversionen bleiben zunächst erhalten; eine Anhebung ist eine gesondert anzukündigende inkompatible Änderung.
 - CI-01: Wöchentlicher Kompatibilitätslauf auf main, zusätzlich zu Pull Requests und manuellem Start.
 - CI-02: Releaseprüfungen installieren das tatsächlich erzeugte versionierte Paket; Veröffentlichung hängt von bestandenen Prüfungen ab.
@@ -26,12 +26,14 @@ Ausgangsstand des main-Branches dokumentiert, vorhandene Prüfungen ausgeführt 
 
 ## Sicherheit und Grenzen
 
-Die Verschlüsselung gespeicherter API-Schlüssel schützt einen isolierten Datenbankabzug. Wer Datenbank und WordPress-Salts bzw. den gesamten Host besitzt, kann die Schlüssel weiterhin entschlüsseln. Bei Salt-Wechsel müssen sie neu eingegeben werden; fehlerhafte Entschlüsselung verwendet keinen unlesbaren Wert als Schlüssel. Konstanten in wp-config.php bleiben eine unterstützte Bereitstellungsoption.
-
-Google-Routes-Schlüssel zusätzlich im Google-Projekt auf die tatsächlich benötigte API und, wo möglich, Server-IP beschränken. Quoten und Budgetbenachrichtigungen im Google-Projekt konfigurieren; eine Budgetbenachrichtigung ist keine garantierte harte Kostensperre.
-
-Historische Bestellmetadaten werden bei optionaler Datenbereinigung erhalten. Transients in einem externen Cache laufen nach ihrer bestehenden TTL aus; fremde Cache-Inhalte werden nicht pauschal gelöscht.
+Die Schlüsselverschlüsselung schützt einen isolierten Datenbankabzug, nicht die gleichzeitige Kompromittierung von Datenbank und WordPress-Salts. Nach Salt-Wechsel muss der Schlüssel neu eingegeben werden. Die Konstante RMWC_GOOGLE_ROUTES_API_KEY behält Vorrang. Google-Schlüssel zusätzlich auf die benötigte API und gegebenenfalls Server-IP beschränken. Quoten und Budgetbenachrichtigungen konfigurieren; Budgetmeldungen sind keine harte Kostensperre. Bei verspäteter Zahlung und fehlendem Bestand ist die bezahlte Bestellung auf on-hold manuell zu klären. Die Klassenteilung erfolgt schrittweise; die gesamte Plugin-Architektur wurde nicht ersetzt.
 
 ## Prüfnachweis
 
-Lokale Syntax-/Fach-/DOM-/Paketprüfungen und GitHub-Integrationsprüfungen werden getrennt dokumentiert. Der vollständige Abschlussnachweis folgt nach den CI-Läufen des finalen Commits. Noch laufende oder fehlende Prüfungen gelten nicht als bestanden.
+- Native PHP-Syntax PHP 8.2–8.6, JavaScript-/Kalender-DOM-Tests, frischer gettext-Abgleich und strikter Plugin Check bestanden.
+- Echte WordPress-/MariaDB-Tests prüfen den Rollback inklusive Inventarzuordnung nach Finalisierungs-Exception, erneute Reservierung, parallele Zahlung im Ablaufpfad und verspätete Zahlung bei inzwischen belegtem Bestand.
+- Bestehende Upgrade-, Zubehör-, Berechtigungs-, Google-Review- und Checkout-Synchronisationstests bleiben verpflichtend.
+
+Die [vollständige Kompatibilitätsmatrix](https://github.com/patsch9/patsch9-rental-engine/actions/runs/46616128515) umfasst zwölf erfolgreiche native Integrationsjobs: sechs Profile jeweils in CPT und HPOS. Profile: deklariertes Minimum, Produktion (WP 7.1.5/WC 11.3.1/PHP 8.4), PHP 8.5, PHP 8.6, Latest sowie WP 7.2-RC3. Versionsstände stehen im jeweiligen Jobprotokoll. Pull Requests verwenden anschließend das kleinere verpflichtende Produktionsprofil; die vollständige Matrix läuft wöchentlich und manuell.
+
+Die finalen PR-Prüfungen sind im Checks-Bereich des Pull Requests nachvollziehbar. Kein Release-Tag, WordPress.org-Upload oder produktiver Shoptest wurde ausgeführt. Releaseworkflows sind so verknüpft, dass das tatsächlich versionierte Paket vor Veröffentlichung installiert, in CPT/HPOS geprüft und dem strikten Plugin Check unterzogen wird.
