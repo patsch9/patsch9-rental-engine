@@ -55,7 +55,7 @@ runs:
         set +e
         wp-env run cli wp plugin check patsch9-rental-engine \
           --format=strict-json \
-          --exclude-files=.distignore,VERSIONING.md,DOCUMENTATION.md,MIGRATION.md,REVIEW-IMPLEMENTATION-2026-12-01.md,.wp-env.json \
+          --exclude-files=.gitignore,.distignore,VERSIONING.md,DOCUMENTATION.md,MIGRATION.md,REVIEW-IMPLEMENTATION-2026-12-01.md,.wp-env.json \
           --exclude-directories=.github,tests,tools,.release-build,.compatibility,.family \
           --require=./wp-content/plugins/plugin-check/cli.php > "$RUNNER_TEMP/rmwc-plugin-check.txt" 2>&1
         status=$?
