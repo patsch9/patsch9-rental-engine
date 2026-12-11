@@ -3,7 +3,7 @@
  * Plugin Name: Patsch9 Rental Engine for WooCommerce
  * Plugin URI: https://github.com/patsch9/patsch9-rental-engine
  * Description: Rental and equipment booking workflows for WooCommerce with availability, pricing, security deposits, terms, documents, and handover/return management.
- * Version: 2026.10.4
+ * Version: 2026.12.1
  * Author: Patrick Schmidt
  * Author URI: https://github.com/patsch9
  * Text Domain: patsch9-rental-engine
@@ -14,17 +14,19 @@
  * Requires at least: 6.9
  * Requires PHP: 8.2
  * WC requires at least: 10.9.4
- * WC tested up to: 10.9.4
+ * WC tested up to: 11.3.1
  */
 
 defined( 'ABSPATH' ) || exit;
 
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-rmwc-legacy-migration.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/class-secrets.php';
+add_action( 'init', static function () { RMWC_Secrets::migrate( 'rmwc_google_routes_api_key' ); }, 1 );
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-rmwc-catalog-button.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-rmwc-required-accessories.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-rmwc-product-context.php';
 
-define( 'RMWC_VERSION', '2026.10.4' );
+define( 'RMWC_VERSION', '2026.12.1' );
 define( 'RMWC_DB_VERSION', '2.0.27' );
 define( 'RMWC_FILE', __FILE__ );
 define( 'RMWC_DIR', plugin_dir_path( __FILE__ ) );

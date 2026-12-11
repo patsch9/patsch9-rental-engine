@@ -2,6 +2,12 @@
 
 Patsch9 Rental Engine erweitert WooCommerce um Vermietungs- und Gerätebuchungsprozesse mit Verfügbarkeit, zeitabhängigen Preisen, Kautionen, Mietbedingungen, Dokumenten sowie Übergabe- und Rückgabeabläufen.
 
+## Stabilitätsupdate 2026.12.1
+
+Fehler bei der Reservierungsfinalisierung räumen Reservierungen und Inventarzuordnungen gemeinsam auf. Trifft eine Zahlung nach Freigabe des Bestands ein, wird die Verfügbarkeit erneut geprüft. Bei Konflikten bleibt die bezahlte Bestellung zur manuellen Klärung auf „Wartend“. Google-Routes-Schlüssel werden verschlüsselt gespeichert; bei geänderten WordPress-Salts müssen sie neu eingegeben werden.
+
+Umsetzung, Tests und Grenzen: [Review-Nachweis](REVIEW-IMPLEMENTATION-2026-12-01.md). Version 2026.12.1 ist vorbereitet und wird erst durch einen Release-Tag veröffentlicht.
+
 ## Funktionsumfang
 
 - Mietzeiträume mit Start-/Enddatum und konfigurierbaren Uhrzeiten.

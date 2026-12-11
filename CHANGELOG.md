@@ -1,5 +1,12 @@
 # Änderungsverlauf
 
+## 2026.12.1 – vorbereitet am 2026-12-01
+
+- Reservierungs-Lebenszyklus ausgelagert; Rollback greift auch bei Exceptions und bereinigt Inventarzuordnungen.
+- Verspätete Zahlungen prüfen den Bestand erneut und landen bei Konflikten zur manuellen Prüfung auf Wartestellung.
+- Google-Routes-Schlüssel verschlüsselt; Kalender mit vollständigen Datumslabels, Auswahlzustand und Fokuswiederherstellung.
+- PHP-Testmatrix und reproduzierbare Kompatibilitätsprofile erweitert; Releases müssen das gebaute Paket mit CPT und HPOS prüfen.
+
 Alle stabilen Releases ab Oktober 2026 verwenden das in [VERSIONING.md](VERSIONING.md) dokumentierte Schema `YYYY.M.PATCH`.
 
 ## 2026.11.1 – 2026-11-03

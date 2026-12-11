@@ -21,7 +21,7 @@ runs:
       run: |
         npm -g --no-fund install @wordpress/env@11.16.0
         real_build_dir="$(realpath "$RMWC_BUILD_DIR")"
-        jq -n --arg path "$real_build_dir" '{core: null, testsEnvironment: false, port: 8880, mappings: {"wp-content/plugins/patsch9-rental-engine": $path}}' > .wp-env.json
+        jq -n --arg path "$real_build_dir" '{core: "https://wordpress.org/wordpress-7.1.5.zip", phpVersion: "8.4", testsEnvironment: false, port: 8880, mappings: {"wp-content/plugins/patsch9-rental-engine": $path}}' > .wp-env.json
 
         # WordPress is cloned by wp-env on a fresh runner. GitHub/network timeouts
         # must not create a false-negative release result, but persistent failures
@@ -47,7 +47,7 @@ runs:
         fi
 
         wp-env run cli wp plugin install plugin-check --activate
-        wp-env run cli wp plugin install woocommerce --activate
+        wp-env run cli wp plugin install woocommerce --version=11.3.1 --activate
         wp-env run cli wp plugin activate patsch9-rental-engine
     - name: Require successful check with no findings
       shell: bash
@@ -55,8 +55,8 @@ runs:
         set +e
         wp-env run cli wp plugin check patsch9-rental-engine \
           --format=strict-json \
-          --exclude-files=.distignore,VERSIONING.md,DOCUMENTATION.md,MIGRATION.md,.wp-env.json \
-          --exclude-directories=.github,tests,.release-build \
+          --exclude-files=.gitignore,.distignore,VERSIONING.md,DOCUMENTATION.md,MIGRATION.md,REVIEW-IMPLEMENTATION-2026-12-01.md,.wp-env.json \
+          --exclude-directories=.github,tests,tools,.release-build,.compatibility,.family \
           --require=./wp-content/plugins/plugin-check/cli.php > "$RUNNER_TEMP/rmwc-plugin-check.txt" 2>&1
         status=$?
         set -e
