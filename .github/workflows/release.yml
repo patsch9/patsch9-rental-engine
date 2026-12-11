@@ -159,16 +159,11 @@ jobs:
           )
           sha256sum "${SLUG}-${VERSION}.zip" > "${SLUG}-${VERSION}.zip.sha256"
 
-      - name: WordPress Plugin Check on release package
-        uses: ./.github/actions/plugin-check
-        with:
-          build-dir: .release-build/patsch9-rental-engine
-
       - name: Integration and Plugin Check of the exact versioned release package
         env:
           P9_RUN_INTEGRATION_TESTS: '1'
-          P9_WP_VERSION: '7.1.5'
-          P9_WC_VERSION: '11.3.1'
+          P9_WP_VERSION: '7.2'
+          P9_WC_VERSION: '11.3.2'
           P9_STORAGE: both
         run: bash tools/ci-integration.sh "$PWD/.release-build/patsch9-rental-engine"
 
